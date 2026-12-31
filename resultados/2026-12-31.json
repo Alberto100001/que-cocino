@@ -1,0 +1,7 @@
+{
+ "corrida": "2026-12-31",
+ "ok": false,
+ "simulado": false,
+ "error": "2026-12-31: sin conexión: timed out; 2026-12-30: sin conexión: timed out",
+ "segundos": 482
+}
