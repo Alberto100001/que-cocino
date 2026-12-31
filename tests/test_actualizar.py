@@ -78,5 +78,21 @@ class Fuentes(unittest.TestCase):
         self.assertEqual(len(actualizar.atrasos(p, 2025, dt.date(2027, 11, 20))), 1)
 
 
+class OtroLector(unittest.TestCase):
+    """GitHub lee los PDF con otro programa que la PC: tiene que dar lo mismo."""
+
+    def test_carnes_en_cualquier_orden(self):
+        from robot import consumo
+        t, v, c, p = "10,0 11,0 12,0 13,0 14,0 15,0", "6,0 6,0 6,0 6,0 6,0 6,0", "1,0 2,0 2,0 3,0 3,0 4,0", "3,0 3,0 4,0 4,0 5,0 5,0"
+        a = "2020 2021 2022 2023 2024 2025"
+        self.assertEqual(consumo.leer("\n".join((t, p, c, v, a))), consumo.leer("\n".join((v, c, p, t, a))))
+
+    def test_la_segunda_lectura_solo_completa_si_coincide(self):
+        from robot.referencia import completar, leer_caba
+        self.assertEqual(leer_caba("IPCBA.Noviembre de 2026")[1], "noviembre de 2026")
+        self.assertEqual(completar(({"a": 1}, "m"), ({"a": 1, "b": 2}, "m"))[0], {"a": 1, "b": 2})
+        self.assertEqual(completar(({"a": 1}, "m"), ({"a": 3, "b": 2}, "m"))[0], {"a": 1})
+
+
 if __name__ == "__main__":
     unittest.main()

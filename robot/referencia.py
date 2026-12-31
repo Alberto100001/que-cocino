@@ -146,7 +146,7 @@ def leer_caba(texto):
             # Si cambió el tamaño del paquete, se lleva al de siempre.
             precios[n] = round(numero(m[4]) * envase[n] / trae, 2)
     # La tapa lleva el mes en que se publicó; el de los precios es "IPCBA. Noviembre de 2026".
-    m = re.search(r"ipcba\. (" + "|".join(MESES) + r") de (20\d\d)", simple(texto))
+    m = re.search(r"ipcba\. ?(" + "|".join(MESES) + r") de (20\d\d)", simple(texto))
     return precios, f"{m[1]} de {m[2]}" if m else None
 
 
@@ -257,12 +257,22 @@ def bajar_indec():
     return {"mes": mes, "url": INDEC, "datos": datos, "historia": leer_historia(planilla, traer(INFLACION))}
 
 
+def completar(firme, otra):
+    """Xpdf (en la PC) y Poppler (en GitHub) ordenan distinto, y a uno se le escapan renglones.
+    La otra lectura suma lo que falta sólo si coincide en todo lo que las dos tienen."""
+    (a, mes), (b, mes_b) = firme, otra
+    if a and mes == mes_b and all(b[k] == a[k] for k in a if k in b):
+        a = {**b, **a}
+    return a, mes
+
+
 def bajar_caba():
     esperado, pagina = informe_caba(json.loads(traer(CABA_INDICE)))
     pdf = re.findall(r"https?://[^\"\s<>]*ir_20\d\d_\d+\.pdf", traer(pagina).decode("utf-8", "replace"))
     if not pdf:
         raise ValueError(f"la página de {esperado} no tiene el informe")
-    datos, mes = leer_caba(texto_pdf(traer(pdf[0])))
+    contenido = traer(pdf[0])
+    datos, mes = completar(*(leer_caba(texto_pdf(contenido, m)) for m in ("-raw", "-layout")))
     if len(datos) < 24 or mes != esperado:
         raise ValueError(f"la Ciudad cambió el formato: {len(datos)} precios de {mes}, esperaba {esperado}")
     return {"mes": mes, "url": pdf[0], "datos": datos}

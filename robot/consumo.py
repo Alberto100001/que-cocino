@@ -23,6 +23,7 @@ def leer(texto):
             continue
         filas = [[numero(x) for x in re.findall(r"\d+,\d+", r)] for r in renglones[max(0, i - 8):i]]
         filas = [f for f in filas if len(f) == len(anios)][-4:]
+        filas.sort(key=lambda f: -f[0])  # el total primero: cada programa lee la tabla en otro orden
         if len(filas) == 4 and all(abs(t - a - b - c) < .35 for t, a, b, c in zip(*filas)):
             # La vacuna es la mayor de las tres al principio de la serie; el cerdo, la menor.
             cerdo, pollo, vacuna = sorted(filas[1:], key=lambda f: f[0])
