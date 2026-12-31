@@ -1,4 +1,7 @@
 {
  "revisado": "2026-12-31",
- "avisos": []
+ "avisos": [
+  "Ciudad: ValueError la Ciudad cambió el formato: 26 precios de None, esperaba noviembre de 2026",
+  "consumo: ValueError el informe de consumo cambió de formato"
+ ]
 }
