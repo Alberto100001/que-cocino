@@ -9,6 +9,18 @@ RAIZ = Path(__file__).resolve().parent.parent
 D = {n: json.loads((RAIZ / f"datos/{n}.json").read_text(encoding="utf-8")) for n in ("ingredientes", "platos", "recetas", "precios", "historia", "preguntas", "consumo", "opiniones", "muestra", "codigos", "comercio", "estado", "pantalla", "voz", "en")}
 
 
+class Voz(unittest.TestCase):
+    def test_espanol_neutro(self):
+        """Lo lee gente de varios países: ni «tenés» ni «cortá» ni «agregala»."""
+        permitidas = set("está estás así más además después detrás demás país inglés japonés ahí sí qué sé mí esté puré ají terminé límite través jamás fainá aquí allí café maní quizás interés carré será serás podrá dirá habrá verás vas dará irá".split())
+        final = re.compile(r"\b[a-zñáéíóú]+(?:ás|és|ís|á|é|í)\b", re.I)
+        pegado = re.compile(r"\b(?:agreg|cort|dej|sac|mezcl|pas|prob|cocin|dor|sec|tap|lav|sum|cont|sorprend|pon|serv|cubr|escurr|sacud|herv)[aei](?:me|nos|les?|l[ao]s?)\b", re.I)
+        fuentes = {n: (RAIZ / n).read_text(encoding="utf-8") for n in ("datos/recetas.json", "datos/preguntas.json", "datos/pantalla.json", "web/index.html", "web/app.js", "web/leer.js")}
+        for n, s in fuentes.items():
+            malas = {m.lower() for m in final.findall(s)} - permitidas | {m.lower() for m in pegado.findall(s)} | {m.lower() for m in re.findall(r"\b(?:vos|recién|heladera|freidora de aire)\b", s if n.startswith("datos/re") or n.startswith("datos/pr") else "")}
+            self.assertEqual(malas, set(), n)
+
+
 class Datos(unittest.TestCase):
     def test_todo_ingrediente_se_puede_marcar(self):
         en_pantalla = [k for v in D["pantalla"]["grupos"].values() for k in v]

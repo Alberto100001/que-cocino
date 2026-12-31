@@ -14,26 +14,26 @@
   "pasos": [
    {
     "titulo": "El sofrito",
-    "texto": "Picá bien chico {cebolla} y {morron}. Cocinalos en {aceite=30} a fuego bajo {t:10}, hasta que la cebolla quede transparente."
+    "texto": "Pica bien chico {cebolla} y {morron}. Cocínalos en {aceite=30} a fuego bajo {t:10}, hasta que la cebolla quede transparente."
    },
    {
     "titulo": "La carne",
-    "texto": "Sumá {carne_picada}, separala con la cuchara y cociná hasta que no quede rosada. Apagá el fuego y agregá {pimenton}, {comino} y sal: así el pimentón no se quema."
+    "texto": "Suma {carne_picada}, sepárala con la cuchara y cocina hasta que no quede rosada. Apaga el fuego y agrega {pimenton}, {comino} y sal: así el pimentón no se quema."
    },
    {
     "titulo": "Enfriar",
-    "texto": "Dejá enfriar el relleno en la heladera {t:20}. Frío se arma mejor y no rompe la masa. Mientras, herví {huevo} durante 10 minutos."
+    "texto": "Deja enfriar el relleno en el refrigerador {t:20}. Frío se arma mejor y no rompe la masa. Mientras, hierve {huevo} durante 10 minutos."
    },
    {
     "titulo": "El armado",
-    "texto": "Picá el huevo duro y {aceitunas}, y mezclalos con el relleno. Repartilo en {tapas_empanada}, mojá el borde con agua y cerralas con repulgue."
+    "texto": "Pica el huevo duro y {aceitunas}, y mézclalos con el relleno. Repártelo en {tapas_empanada}, moja el borde con agua y ciérralas con repulgue."
    },
    {
     "titulo": "La cocción",
     "texto": {
-     "horno": "Pincelá la placa con aceite. Horneá a 220 °C {t:20}, hasta que estén doradas.",
-     "freidora": "Pincelalas con {aceite=5}. Cociná en tandas, sin encimarlas, a 180 °C {t:12}. Dalas vuelta a la mitad.",
-     "sarten": "Calentá {aceite=500} en una olla chica. Freí de a dos o tres, 2 minutos por lado, y escurrilas en papel."
+     "horno": "Pincela la placa con aceite. Hornea a 220 °C {t:20}, hasta que estén doradas.",
+     "freidora": "Pincélalas con {aceite=5}. Cocina en tandas, sin encimarlas, a 180 °C {t:12}. Voltéalas a la mitad.",
+     "sarten": "Calienta {aceite=500} en una olla chica. Fríe de a dos o tres, 2 minutos por lado, y escúrrelas en papel."
     }
    }
   ]
@@ -46,31 +46,31 @@
   "pasos": [
    {
     "titulo": "La masa",
-    "texto": "Disolvé {levadura} en {agua=300} tibia. Mezclá con {harina}, {sal=2} y {aceite=20}. Amasá {t:10}, hasta que quede lisa."
+    "texto": "Disuelve {levadura} en {agua=300} tibia. Mezcla con {harina}, {sal=2} y {aceite=20}. Amasa {t:10}, hasta que quede lisa."
    },
    {
     "titulo": "El levado",
-    "texto": "Tapá la masa y dejala en un lugar tibio {t:60}, hasta que duplique su tamaño."
+    "texto": "Tapa la masa y déjala en un lugar tibio {t:60}, hasta que duplique su tamaño."
    },
    {
     "titulo": "La salsa",
     "texto": {
-     "horno": "Mezclá {tomate_triturado} con {aceite=10}, sal y {oregano}. No hace falta cocinarla: se hace en el horno.",
-     "sarten": "Cociná {tomate_triturado} con {aceite=10}, sal y {oregano} {t:10}."
+     "horno": "Mezcla {tomate_triturado} con {aceite=10}, sal y {oregano}. No hace falta cocinarla: se hace en el horno.",
+     "sarten": "Cocina {tomate_triturado} con {aceite=10}, sal y {oregano} {t:10}."
     }
    },
    {
     "titulo": "La cocción",
     "texto": {
-     "horno": "Estirá la masa en una placa aceitada y cubrila con la salsa. Horneá a 240 °C {t:10}.",
-     "sarten": "Estirá discos finos del tamaño de tu sartén. Cocinalos tapados a fuego bajo {t:5}, dalos vuelta y poneles la salsa."
+     "horno": "Estira la masa en una placa aceitada y cúbrela con la salsa. Hornea a 240 °C {t:10}.",
+     "sarten": "Estira discos finos del tamaño de tu sartén. Cocínalos tapados a fuego bajo {t:5}, voltéalos y ponles la salsa."
     }
    },
    {
     "titulo": "El queso",
     "texto": {
-     "horno": "Repartí {muzzarella} por encima y horneá {t:6} más, hasta que se funda.",
-     "sarten": "Repartí {muzzarella} por encima, tapá y cociná a fuego bajo {t:5}, hasta que se funda."
+     "horno": "Reparte {muzzarella} por encima y hornea {t:6} más, hasta que se funda.",
+     "sarten": "Reparte {muzzarella} por encima, tapa y cocina a fuego bajo {t:5}, hasta que se funda."
     }
    }
   ]
@@ -80,23 +80,23 @@
   "pasos": [
    {
     "titulo": "Las papas",
-    "texto": "Herví {papa} con cáscara unos {t:30}, hasta que se pinchen fácil. Pelalas y pisalas calientes, sin grumos."
+    "texto": "Hierve {papa} con cáscara unos {t:30}, hasta que se pinchen fácil. Pélalas y aplástalas calientes, sin grumos."
    },
    {
     "titulo": "La masa",
-    "texto": "Cuando el puré esté tibio, sumá {huevo}, sal y {harina} de a poco. Uní sin amasar de más: así quedan livianos."
+    "texto": "Cuando el puré esté tibio, suma {huevo}, sal y {harina} de a poco. Une sin amasar de más: así quedan livianos."
    },
    {
     "titulo": "La salsa",
-    "texto": "Picá {cebolla} y dorala en {aceite}. Agregá {tomate_triturado} y sal, y cociná a fuego bajo {t:20}."
+    "texto": "Pica {cebolla} y dórala en {aceite}. Agrega {tomate_triturado} y sal, y cocina a fuego bajo {t:20}."
    },
    {
     "titulo": "Dar forma",
-    "texto": "Hacé rollitos de un dedo de ancho y cortalos en trozos de 2 cm. Marcalos con un tenedor si querés."
+    "texto": "Haz rollitos de un dedo de ancho y córtalos en trozos de 2 cm. Márcalos con un tenedor si quieres."
    },
    {
     "titulo": "Al agua",
-    "texto": "Herví agua con sal. Cocinalos en tandas y sacalos cuando suben. Serví con la salsa y {queso_rallado}."
+    "texto": "Hierve agua con sal. Cocínalos en tandas y sácalos cuando suben. Sirve con la salsa y {queso_rallado}."
    }
   ]
  },
@@ -105,19 +105,19 @@
   "pasos": [
    {
     "titulo": "Preparar",
-    "texto": "Lavá {lentejas} y dejalas en agua mientras cortás el resto."
+    "texto": "Lava {lentejas} y déjalas en agua mientras cortas el resto."
    },
    {
     "titulo": "Dorar",
-    "texto": "En {aceite}, dorá {panceta} y {chorizo_colorado} en rodajas {t:5}. Sumá {cebolla}, {morron} y {zanahoria} picados, y cociná {t:10} más."
+    "texto": "En {aceite}, dora {panceta} y {chorizo_colorado} en rodajas {t:5}. Suma {cebolla}, {morron} y {zanahoria} picados, y cocina {t:10} más."
    },
    {
     "titulo": "La olla",
-    "texto": "Agregá {tomate_triturado}, {pimenton} y las lentejas escurridas. Cubrí con {agua=1200} y cociná a fuego bajo {t:25}."
+    "texto": "Agrega {tomate_triturado}, {pimenton} y las lentejas escurridas. Cubre con {agua=1200} y cocina a fuego bajo {t:25}."
    },
    {
     "titulo": "Las papas",
-    "texto": "Sumá {papa} en cubos y cociná {t:20}, hasta que todo esté tierno. Probá la sal recién ahora: el chorizo ya aporta."
+    "texto": "Suma {papa} en cubos y cocina {t:20}, hasta que todo esté tierno. Prueba la sal sólo ahora: el chorizo ya aporta."
    }
   ]
  },
@@ -128,19 +128,19 @@
   "pasos": [
    {
     "titulo": "El adobo",
-    "texto": "Sacale la grasa de más a {matambre}. Condimentalo con sal, {ajo} picado, {oregano} y el jugo de {limon}. Dejalo {t:15}."
+    "texto": "Sácale la grasa de más a {matambre}. Condiméntalo con sal, {ajo} picado, {oregano} y el jugo de {limon}. Déjalo {t:15}."
    },
    {
     "titulo": "Primera hora",
-    "texto": "Ponelo en una placa con la grasa hacia arriba y {agua=250}. Tapalo con papel aluminio y horneá a 180 °C {t:60}."
+    "texto": "Ponlo en una placa con la grasa hacia arriba y {agua=250}. Tápalo con papel aluminio y hornea a 180 °C {t:60}."
    },
    {
     "titulo": "Las papas",
-    "texto": "Cortá {papa} en rodajas finas y mezclalas con {aceite} y sal. Acomodalas alrededor de la carne."
+    "texto": "Corta {papa} en rodajas finas y mézclalas con {aceite} y sal. Acomódalas alrededor de la carne."
    },
    {
     "titulo": "Dorar",
-    "texto": "Sin el aluminio, horneá a 200 °C {t:40}, hasta que la carne esté tierna y las papas doradas."
+    "texto": "Sin el aluminio, hornea a 200 °C {t:40}, hasta que la carne esté tierna y las papas doradas."
    }
   ]
  },
@@ -149,23 +149,23 @@
   "pasos": [
    {
     "titulo": "La noche anterior",
-    "texto": "Poné en remojo, por separado, {maiz_blanco} y {porotos_alubia} con mucha agua."
+    "texto": "Pon en remojo, por separado, {maiz_blanco} y {porotos_alubia} con mucha agua."
    },
    {
     "titulo": "Los granos",
-    "texto": "Escurrilos y ponelos en una olla con {agua=3000} limpia. Herví a fuego bajo {t:90}, sacando la espuma."
+    "texto": "Escúrrelos y ponlos en una olla con {agua=3000} limpia. Hierve a fuego bajo {t:90}, sacando la espuma."
    },
    {
     "titulo": "Las carnes",
-    "texto": "Sumá {guiso_corte} en cubos y {panceta}. Cociná {t:60}, agregando agua caliente si hace falta."
+    "texto": "Suma {guiso_corte} en cubos y {panceta}. Cocina {t:60}, agregando agua caliente si hace falta."
    },
    {
     "titulo": "El zapallo",
-    "texto": "Agregá {zapallo} en cubos y {chorizo_colorado} en rodajas. Cociná {t:45}, revolviendo, hasta que el zapallo se deshaga y espese."
+    "texto": "Agrega {zapallo} en cubos y {chorizo_colorado} en rodajas. Cocina {t:45}, revolviendo, hasta que el zapallo se deshaga y espese."
    },
    {
     "titulo": "La salsa",
-    "texto": "Cociná {verdeo} picado en {aceite}, apagá el fuego y sumá {pimenton}. Servila por encima."
+    "texto": "Cocina {verdeo} picado en {aceite}, apaga el fuego y suma {pimenton}. Sírvela por encima."
    }
   ]
  },
@@ -177,18 +177,18 @@
   "pasos": [
    {
     "titulo": "La mezcla",
-    "texto": "Batí {harina_garbanzo} con {agua=750}, {sal=1} y {aceite=30}, hasta que no queden grumos. Dejá descansar {t:20}."
+    "texto": "Bate {harina_garbanzo} con {agua=750}, {sal=1} y {aceite=30}, hasta que no queden grumos. Deja descansar {t:20}."
    },
    {
     "titulo": "La cocción",
     "texto": {
-     "horno": "Calentá una placa con {aceite=30} en el horno a 230 °C. Volcá la mezcla, de medio centímetro de alto, y horneá {t:20}.",
-     "sarten": "Calentá una sartén con {aceite=30}. Volcá la mezcla, de medio centímetro de alto. Cociná tapado a fuego medio {t:8}, dala vuelta y dorá {t:4} más. Si hace falta, hacé dos tandas."
+     "horno": "Calienta una placa con {aceite=30} en el horno a 230 °C. Vuelca la mezcla, de medio centímetro de alto, y hornea {t:20}.",
+     "sarten": "Calienta una sartén con {aceite=30}. Vuelca la mezcla, de medio centímetro de alto. Cocina tapado a fuego medio {t:8}, voltéala y dora {t:4} más. Si hace falta, haz dos tandas."
     }
    },
    {
     "titulo": "El final",
-    "texto": "Cortala en porciones y terminá con {pimienta}. Se come caliente."
+    "texto": "Córtala en porciones y termina con {pimienta}. Se come caliente."
    }
   ]
  },
@@ -207,22 +207,22 @@
   "pasos": [
    {
     "titulo": "Empanar",
-    "texto": "Batí {huevo} con {ajo} picado y sal. Pasá {milanesa_corte}, en bifes finos, por el huevo y después por {pan_rallado}, apretando bien."
+    "texto": "Bate {huevo} con {ajo} picado y sal. Pasa {milanesa_corte}, en bifes finos, por el huevo y después por {pan_rallado}, apretando bien."
    },
    {
     "titulo": "Las papas",
-    "texto": "Herví {papa} en cubos en agua con sal {t:20}, hasta que estén tiernas."
+    "texto": "Hierve {papa} en cubos en agua con sal {t:20}, hasta que estén tiernas."
    },
    {
     "titulo": "El puré",
-    "texto": "Escurrilas y pisalas con {manteca} y {leche} caliente. Ajustá la sal."
+    "texto": "Escúrrelas y aplástalas con {manteca} y {leche} caliente. Ajusta la sal."
    },
    {
     "titulo": "La cocción",
     "texto": {
-     "horno": "Pincelá una placa y las milanesas con {aceite}. Horneá a 200 °C {t:20}, dándolas vuelta a la mitad.",
-     "freidora": "Pincelalas con {aceite}. Cociná a 200 °C {t:10}, sin encimarlas, y dalas vuelta a la mitad.",
-     "sarten": "Calentá {aceite} en una sartén. Freílas 3 minutos por lado y escurrilas en papel."
+     "horno": "Pincela una placa y las milanesas con {aceite}. Hornea a 200 °C {t:20}, volteándolas a la mitad.",
+     "freidora": "Pincélalas con {aceite}. Cocina a 200 °C {t:10}, sin encimarlas, y voltéalas a la mitad.",
+     "sarten": "Calienta {aceite} en una sartén. Fríelas 3 minutos por lado y escúrrelas en papel."
     }
    }
   ]
@@ -232,23 +232,23 @@
   "pasos": [
    {
     "titulo": "Cortar",
-    "texto": "Cortá {bife} en láminas muy finas. Si la carne pasa antes 30 minutos por el freezer, se corta mucho mejor."
+    "texto": "Corta {bife} en láminas muy finas. Si la carne pasa antes 30 minutos por el congelador, se corta mucho mejor."
    },
    {
     "titulo": "Marinar",
-    "texto": "Mezclá {soja}, {azucar}, {aceite_sesamo} y {ajo} picado. Sumá la carne y {cebolla} en tiras. Dejalo en la heladera {t:30}."
+    "texto": "Mezcla {soja}, {azucar}, {aceite_sesamo} y {ajo} picado. Suma la carne y {cebolla} en tiras. Déjalo en el refrigerador {t:30}."
    },
    {
     "titulo": "El arroz",
-    "texto": "Lavá {arroz} y cocinalo tapado, a fuego bajo, en {agua=600} con sal {t:18}."
+    "texto": "Lava {arroz} y cocínalo tapado, a fuego bajo, en {agua=600} con sal {t:18}."
    },
    {
     "titulo": "Fuego fuerte",
-    "texto": "Calentá mucho una sartén y salteá la carne en tandas, 3 minutos cada una. Si la amontonás, se hierve en vez de dorarse."
+    "texto": "Calienta mucho una sartén y saltea la carne en tandas, 3 minutos cada una. Si la amontonas, se hierve en vez de dorarse."
    },
    {
     "titulo": "Servir",
-    "texto": "Poné la carne sobre el arroz y terminá con {verdeo} picado."
+    "texto": "Pon la carne sobre el arroz y termina con {verdeo} picado."
    }
   ]
  },
@@ -257,23 +257,23 @@
   "pasos": [
    {
     "titulo": "El arroz",
-    "texto": "Lavá {arroz} y cocinalo tapado, a fuego bajo, en {agua=640} {t:18}."
+    "texto": "Lava {arroz} y cocínalo tapado, a fuego bajo, en {agua=640} {t:18}."
    },
    {
     "titulo": "La espinaca",
-    "texto": "Pasá {espinaca} un minuto por agua hirviendo, escurrila bien y condimentala con {aceite_sesamo=5}."
+    "texto": "Pasa {espinaca} un minuto por agua hirviendo, escúrrela bien y condiméntala con {aceite_sesamo=5}."
    },
    {
     "titulo": "Las verduras",
-    "texto": "Cortá {zanahoria} y {zapallito} en tiras finas. Salteá cada una por separado con unas gotas del aceite de sésamo, 3 minutos."
+    "texto": "Corta {zanahoria} y {zapallito} en tiras finas. Saltea cada una por separado con unas gotas del aceite de sésamo, 3 minutos."
    },
    {
     "titulo": "La carne",
-    "texto": "Cociná {carne_picada} con {soja}, hasta que se dore y no quede líquido, unos {t:8}."
+    "texto": "Cocina {carne_picada} con {soja}, hasta que se dore y no quede líquido, unos {t:8}."
    },
    {
     "titulo": "Armar",
-    "texto": "Hacé {huevo} a la plancha con {aceite_sesamo=10}. En cada bol: arroz abajo, cada ingrediente en su sector y el huevo arriba. Sumá {gochujang} al gusto y mezclá todo antes de comer."
+    "texto": "Haz {huevo} a la plancha con {aceite_sesamo=10}. En cada bol: arroz abajo, cada ingrediente en su sector y el huevo arriba. Suma {gochujang} al gusto y mezcla todo antes de comer."
    }
   ]
  },
@@ -292,31 +292,31 @@
   "pasos": [
    {
     "titulo": "Rebozar",
-    "texto": "Secá bien {pollo_pata}, en trozos, y salalo. Cubrilo con {fecula} y sacudí lo que sobre."
+    "texto": "Seca bien {pollo_pata}, en trozos, y sálalo. Cúbrelo con {fecula} y sacude lo que sobre."
    },
    {
     "titulo": "Primera cocción",
     "texto": {
-     "sarten": "Calentá {aceite} en una olla. Freí en tandas a fuego medio {t:10} y dejá reposar 5 minutos.",
-     "freidora": "Mezclá el pollo con {aceite}. Cociná a 180 °C {t:18}, sin encimar, y dalo vuelta a la mitad.",
-     "horno": "Mezclá el pollo con {aceite} y ponelo en una placa. Horneá a 200 °C {t:30} y dalo vuelta a la mitad."
+     "sarten": "Calienta {aceite} en una olla. Fríe en tandas a fuego medio {t:10} y deja reposar 5 minutos.",
+     "freidora": "Mezcla el pollo con {aceite}. Cocina a 180 °C {t:18}, sin encimar, y voltéalo a la mitad.",
+     "horno": "Mezcla el pollo con {aceite} y ponlo en una placa. Hornea a 200 °C {t:30} y voltéalo a la mitad."
     }
    },
    {
     "titulo": "La salsa",
-    "texto": "Calentá {gochujang}, {soja}, {miel}, {ketchup} y {ajo} picado {t:2}, hasta que la salsa brille."
+    "texto": "Calienta {gochujang}, {soja}, {miel}, {ketchup} y {ajo} picado {t:2}, hasta que la salsa brille."
    },
    {
     "titulo": "Que quede crocante",
     "texto": {
-     "sarten": "Freílo otra vez con el aceite bien caliente {t:3}. Cortá la pieza más grande: no tiene que quedar nada rosado.",
-     "freidora": "Subí a 200 °C y cociná {t:6} más. Cortá la pieza más grande: no tiene que quedar nada rosado.",
-     "horno": "Subí a 230 °C y horneá {t:10} más. Cortá la pieza más grande: no tiene que quedar nada rosado."
+     "sarten": "Fríelo otra vez con el aceite bien caliente {t:3}. Corta la pieza más grande: no tiene que quedar nada rosado.",
+     "freidora": "Sube a 200 °C y cocina {t:6} más. Corta la pieza más grande: no tiene que quedar nada rosado.",
+     "horno": "Sube a 230 °C y hornea {t:10} más. Corta la pieza más grande: no tiene que quedar nada rosado."
     }
    },
    {
     "titulo": "Glasear",
-    "texto": "Pasá el pollo por la salsa y servilo enseguida."
+    "texto": "Pasa el pollo por la salsa y sírvelo enseguida."
    }
   ]
  },
@@ -325,19 +325,19 @@
   "pasos": [
    {
     "titulo": "Antes de empezar",
-    "texto": "Cociná {arroz} con anticipación y enfrialo en la heladera. El del día anterior es el mejor. Tiene que estar siempre refrigerado."
+    "texto": "Cocina {arroz} con anticipación y enfríalo en el refrigerador. El del día anterior es el mejor. Tiene que estar siempre refrigerado."
    },
    {
     "titulo": "La base",
-    "texto": "Dorá {panceta} en tiras. Sumá {kimchi} picado y cociná {t:4}."
+    "texto": "Dora {panceta} en tiras. Suma {kimchi} picado y cocina {t:4}."
    },
    {
     "titulo": "El arroz",
-    "texto": "Agregá el arroz frío y un poco del jugo del kimchi. Salteá a fuego fuerte {t:5}, hasta que se dore."
+    "texto": "Agrega el arroz frío y un poco del jugo del kimchi. Saltea a fuego fuerte {t:5}, hasta que se dore."
    },
    {
     "titulo": "El final",
-    "texto": "Condimentá con {soja} y {aceite_sesamo}. Serví con {huevo} fritos y {verdeo} picado."
+    "texto": "Condimenta con {soja} y {aceite_sesamo}. Sirve con {huevo} fritos y {verdeo} picado."
    }
   ]
  },
@@ -356,27 +356,27 @@
   "pasos": [
    {
     "titulo": "El arroz y el repollo",
-    "texto": "Cociná {arroz} tapado, a fuego bajo, en {agua=600} {t:18}. Cortá {repollo} bien fino y dejalo en agua fría."
+    "texto": "Cocina {arroz} tapado, a fuego bajo, en {agua=600} {t:18}. Corta {repollo} bien fino y déjalo en agua fría."
    },
    {
     "titulo": "Empanar",
-    "texto": "Aplastá un poco {cerdo_corte} y salalo. Pasalo por {harina}, después por {huevo} batidos y al final por {pan_rallado}."
+    "texto": "Aplasta un poco {cerdo_corte} y sálalo. Pásalo por {harina}, después por {huevo} batidos y al final por {pan_rallado}."
    },
    {
     "titulo": "La cocción",
     "texto": {
-     "sarten": "Calentá {aceite} y freí a fuego medio 4 minutos por lado, hasta que esté cocido en el centro.",
-     "freidora": "Pincelá con {aceite}. Cociná a 190 °C {t:14} y dalo vuelta a la mitad. Revisá que esté cocido en el centro.",
-     "horno": "Pincelá con {aceite}. Horneá a 210 °C {t:22} y dalo vuelta a la mitad. Revisá que esté cocido en el centro."
+     "sarten": "Calienta {aceite} y fríe a fuego medio 4 minutos por lado, hasta que esté cocido en el centro.",
+     "freidora": "Pincela con {aceite}. Cocina a 190 °C {t:14} y voltéalo a la mitad. Revisa que esté cocido en el centro.",
+     "horno": "Pincela con {aceite}. Hornea a 210 °C {t:22} y voltéalo a la mitad. Revisa que esté cocido en el centro."
     }
    },
    {
     "titulo": "La salsa",
-    "texto": "Mezclá {ketchup} con {salsa_inglesa}."
+    "texto": "Mezcla {ketchup} con {salsa_inglesa}."
    },
    {
     "titulo": "Servir",
-    "texto": "Cortá la carne en tiras. Serví con el arroz, el repollo escurrido y la salsa."
+    "texto": "Corta la carne en tiras. Sirve con el arroz, el repollo escurrido y la salsa."
    }
   ]
  },
@@ -385,23 +385,23 @@
   "pasos": [
    {
     "titulo": "El arroz",
-    "texto": "Cociná {arroz} tapado, a fuego bajo, en {agua=640} {t:18}."
+    "texto": "Cocina {arroz} tapado, a fuego bajo, en {agua=640} {t:18}."
    },
    {
     "titulo": "El caldo",
-    "texto": "Disolvé {caldo} en {agua=300} caliente, en una sartén. Sumá {soja}, {azucar} y {cebolla} en tiras. Cociná {t:5}."
+    "texto": "Disuelve {caldo} en {agua=300} caliente, en una sartén. Suma {soja}, {azucar} y {cebolla} en tiras. Cocina {t:5}."
    },
    {
     "titulo": "El pollo",
-    "texto": "Agregá {pollo_pata} sin hueso, en trozos chicos. Cociná {t:8}, hasta que no quede rosado."
+    "texto": "Agrega {pollo_pata} sin hueso, en trozos chicos. Cocina {t:8}, hasta que no quede rosado."
    },
    {
     "titulo": "El huevo",
-    "texto": "Volcá {huevo} apenas batidos, en círculo. Tapá y cociná {t:3}, hasta que cuajen."
+    "texto": "Vuelca {huevo} apenas batidos, en círculo. Tapa y cocina {t:3}, hasta que cuajen."
    },
    {
     "titulo": "Servir",
-    "texto": "Poné todo, con su jugo, sobre el arroz."
+    "texto": "Pon todo, con su jugo, sobre el arroz."
    }
   ]
  },
@@ -410,19 +410,19 @@
   "pasos": [
    {
     "titulo": "Dorar",
-    "texto": "Dorá {guiso_corte} en cubos con {manteca=15}. Sumá {cebolla} en tiras y cociná {t:8}."
+    "texto": "Dora {guiso_corte} en cubos con {manteca=15}. Suma {cebolla} en tiras y cocina {t:8}."
    },
    {
     "titulo": "La olla",
-    "texto": "Agregá {agua=900} y {caldo}. Cociná a fuego bajo {t:25}."
+    "texto": "Agrega {agua=900} y {caldo}. Cocina a fuego bajo {t:25}."
    },
    {
     "titulo": "Las verduras",
-    "texto": "Sumá {papa} y {zanahoria} en trozos, y seguí {t:20}. Mientras, cociná {arroz} en {agua=640}."
+    "texto": "Suma {papa} y {zanahoria} en trozos, y sigue {t:20}. Mientras, cocina {arroz} en {agua=640}."
    },
    {
     "titulo": "Espesar",
-    "texto": "En una sartén, tostá {harina} con {manteca=25} y {curry}, revolviendo {t:3}. Sumá esa pasta a la olla y revolvé hasta que espese."
+    "texto": "En una sartén, tuesta {harina} con {manteca=25} y {curry}, revolviendo {t:3}. Suma esa pasta a la olla y revuelve hasta que espese."
    },
    {
     "titulo": "Servir",
@@ -435,23 +435,23 @@
   "pasos": [
    {
     "titulo": "Elegir el pescado",
-    "texto": "Usá {pescado_blanco} que haya estado congelado a -20 °C durante 5 días, y descongelalo en la heladera. El limón no mata los parásitos."
+    "texto": "Usa {pescado_blanco} que haya estado congelado a -20 °C durante 5 días, y descongélalo en el refrigerador. El limón no mata los parásitos."
    },
    {
     "titulo": "La guarnición",
-    "texto": "Herví {batata} {t:25} y {choclo} {t:10}. Dejalos enfriar."
+    "texto": "Hierve {batata} {t:25} y {choclo} {t:10}. Déjalos enfriar."
    },
    {
     "titulo": "Cortar",
-    "texto": "Cortá el pescado en cubos de 2 cm. Cortá {cebolla_morada} en tiras muy finas y lavalas con agua fría."
+    "texto": "Corta el pescado en cubos de 2 cm. Corta {cebolla_morada} en tiras muy finas y lávalas con agua fría."
    },
    {
     "titulo": "El limón",
-    "texto": "Mezclá el pescado con sal, {aji_picante} picado y el jugo de {limon}. Dejalo en la heladera {t:10}."
+    "texto": "Mezcla el pescado con sal, {aji_picante} picado y el jugo de {limon}. Déjalo en el refrigerador {t:10}."
    },
    {
     "titulo": "Servir",
-    "texto": "Sumá la cebolla y {cilantro} picado. Serví enseguida, con la batata y el choclo."
+    "texto": "Suma la cebolla y {cilantro} picado. Sirve enseguida, con la batata y el choclo."
    }
   ]
  },
@@ -460,23 +460,23 @@
   "pasos": [
    {
     "titulo": "Elegir el pescado",
-    "texto": "Usá {pescado_blanco} que haya estado congelado a -20 °C durante 5 días, y descongelalo en la heladera. El limón no mata los parásitos."
+    "texto": "Usa {pescado_blanco} que haya estado congelado a -20 °C durante 5 días, y descongélalo en el refrigerador. El limón no mata los parásitos."
    },
    {
     "titulo": "Los mariscos",
-    "texto": "En agua hirviendo con sal, cociná {langostinos} pelados {t:2} y {calamar} en anillas {t:1}. Pasalos a agua con hielo."
+    "texto": "En agua hirviendo con sal, cocina {langostinos} pelados {t:2} y {calamar} en anillas {t:1}. Pásalos a agua con hielo."
    },
    {
     "titulo": "La batata",
-    "texto": "Herví {batata} {t:25} y cortala en rodajas."
+    "texto": "Hierve {batata} {t:25} y córtala en rodajas."
    },
    {
     "titulo": "El limón",
-    "texto": "Cortá el pescado en cubos y mezclalo con sal, {aji_picante} picado y el jugo de {limon}. Dejalo en la heladera {t:10}."
+    "texto": "Corta el pescado en cubos y mézclalo con sal, {aji_picante} picado y el jugo de {limon}. Déjalo en el refrigerador {t:10}."
    },
    {
     "titulo": "Servir",
-    "texto": "Agregá los mariscos, {cebolla_morada} en tiras finas y {cilantro}. Serví enseguida, con la batata."
+    "texto": "Agrega los mariscos, {cebolla_morada} en tiras finas y {cilantro}. Sirve enseguida, con la batata."
    }
   ]
  },
@@ -485,19 +485,19 @@
   "pasos": [
    {
     "titulo": "Los langostinos",
-    "texto": "Cocinalos primero: {langostinos} pelados, {t:2} en agua hirviendo con sal, hasta que estén rosados. Pasalos a agua con hielo."
+    "texto": "Cocínalos primero: {langostinos} pelados, {t:2} en agua hirviendo con sal, hasta que estén rosados. Pásalos a agua con hielo."
    },
    {
     "titulo": "La salsa",
-    "texto": "Mezclá el jugo de {limon} y de {naranja} con {ketchup} y sal."
+    "texto": "Mezcla el jugo de {limon} y de {naranja} con {ketchup} y sal."
    },
    {
     "titulo": "Las verduras",
-    "texto": "Picá {tomate} sin semillas y cortá {cebolla_morada} en tiras finas."
+    "texto": "Pica {tomate} sin semillas y corta {cebolla_morada} en tiras finas."
    },
    {
     "titulo": "Unir",
-    "texto": "Mezclá todo y dejalo en la heladera {t:10}. Sumá {cilantro} al servir."
+    "texto": "Mezcla todo y déjalo en el refrigerador {t:10}. Suma {cilantro} al servir."
    }
   ]
  },
@@ -516,26 +516,26 @@
   "pasos": [
    {
     "titulo": "La noche anterior",
-    "texto": "Poné en remojo {porotos_negros} con mucha agua."
+    "texto": "Pon en remojo {porotos_negros} con mucha agua."
    },
    {
     "titulo": "Las dos ollas",
-    "texto": "En una olla, herví {falda} en agua con sal {t:90}, hasta que se deshaga. En otra, los porotos escurridos en {agua=1500} limpia, el mismo tiempo."
+    "texto": "En una olla, hierve {falda} en agua con sal {t:90}, hasta que se deshaga. En otra, los porotos escurridos en {agua=1500} limpia, el mismo tiempo."
    },
    {
     "titulo": "El sofrito",
-    "texto": "Picá {cebolla}, {morron} y {ajo}, y cocinalos en {aceite=30} {t:10}. Poné la mitad en los porotos."
+    "texto": "Pica {cebolla}, {morron} y {ajo}, y cocínalos en {aceite=30} {t:10}. Pon la mitad en los porotos."
    },
    {
     "titulo": "Desmechar",
-    "texto": "Deshilachá la carne y sumala al resto del sofrito con {tomate_triturado}, {comino} y un cucharón de su caldo. Cociná {t:20}. Mientras, hacé {arroz} en {agua=600}."
+    "texto": "Deshilacha la carne y súmala al resto del sofrito con {tomate_triturado}, {comino} y un cucharón de su caldo. Cocina {t:20}. Mientras, haz {arroz} en {agua=600}."
    },
    {
     "titulo": "El plátano",
     "texto": {
-     "sarten": "Cortá {platano} bien maduro en rodajas. Freílas en {aceite=120}, 2 minutos por lado.",
-     "freidora": "Cortá {platano} bien maduro en rodajas y pincelalas con {aceite=10}. Cociná a 190 °C {t:10} y dalas vuelta a la mitad.",
-     "horno": "Cortá {platano} bien maduro en rodajas y pincelalas con {aceite=15}. Horneá a 200 °C {t:20} y dalas vuelta a la mitad."
+     "sarten": "Corta {platano} bien maduro en rodajas. Fríelas en {aceite=120}, 2 minutos por lado.",
+     "freidora": "Corta {platano} bien maduro en rodajas y pincélalas con {aceite=10}. Cocina a 190 °C {t:10} y voltéalas a la mitad.",
+     "horno": "Corta {platano} bien maduro en rodajas y pincélalas con {aceite=15}. Hornea a 200 °C {t:20} y voltéalas a la mitad."
     }
    },
    {
@@ -553,27 +553,27 @@
   "pasos": [
    {
     "titulo": "El pollo",
-    "texto": "Herví {pollo_pechuga} en agua con sal {t:25}, hasta que no quede rosada. Dejala enfriar y desmechala."
+    "texto": "Hierve {pollo_pechuga} en agua con sal {t:25}, hasta que no quede rosada. Déjala enfriar y desméchala."
    },
    {
     "titulo": "La masa",
-    "texto": "Mezclá {harina_arepas} con {agua=500} tibia y {sal=1}. Dejá reposar {t:5}: tiene que quedar suave y sin grietas."
+    "texto": "Mezcla {harina_arepas} con {agua=500} tibia y {sal=1}. Deja reposar {t:5}: tiene que quedar suave y sin grietas."
    },
    {
     "titulo": "Las arepas",
     "texto": {
-     "horno": "Formá {n=8} discos de 1,5 cm. Doralos en una plancha 4 minutos por lado y terminalos en el horno a 200 °C {t:10}.",
-     "freidora": "Formá {n=8} discos de 1,5 cm. Cocinalos a 190 °C {t:15} y dalos vuelta a la mitad.",
-     "sarten": "Formá {n=8} discos de 1,5 cm. Cocinalos en una plancha a fuego medio-bajo, unos 8 minutos por lado, hasta que suenen huecos al golpearlos."
+     "horno": "Forma {n=8} discos de 1,5 cm. Dóralos en una plancha 4 minutos por lado y termínalos en el horno a 200 °C {t:10}.",
+     "freidora": "Forma {n=8} discos de 1,5 cm. Cocínalos a 190 °C {t:15} y voltéalos a la mitad.",
+     "sarten": "Forma {n=8} discos de 1,5 cm. Cocínalos en una plancha a fuego medio-bajo, unos 8 minutos por lado, hasta que suenen huecos al golpearlos."
     }
    },
    {
     "titulo": "El relleno",
-    "texto": "Pisá {palta} con el jugo de {limon}. Mezclala con {mayonesa}, {cebolla} picada, {cilantro} y el pollo."
+    "texto": "Aplasta {palta} con el jugo de {limon}. Mézclala con {mayonesa}, {cebolla} picada, {cilantro} y el pollo."
    },
    {
     "titulo": "Rellenar",
-    "texto": "Abrí las arepas calientes con un cuchillo y rellenalas."
+    "texto": "Abre las arepas calientes con un cuchillo y rellénalas."
    }
   ]
  }

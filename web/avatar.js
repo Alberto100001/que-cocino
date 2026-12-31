@@ -196,7 +196,7 @@ void main(){
   }
 
   // En la página va una imagen por gesto. Con mouse y una placa que alcance, encima se dibuja el modelo en vivo.
-  const dibujar = (gesto = 'cocina', cosa = '') => `<span class="yo-cara" data-gesto="${gesto}"><img src="avatar/${gesto}.webp" width="350" height="520" alt="">${cosa}</span>`;
+  const dibujar = (gesto = 'cocina', cosa = '') => `<span class="yo-cara" data-gesto="${gesto}"><img src="${document.body.dataset.ruta || ''}avatar/${gesto}.webp" width="350" height="520" alt="">${cosa}</span>`;
   function animar() {
     let m; try { m = crear(350, 520); } catch { return; } if (!m) return;
     let mx = 0, my = 0, x = 0, y = 0, act = [...GESTOS.cocina], par = 1, antes = 0, guino = 0, quieto = false, medido = false, vivo = true;
