@@ -11,18 +11,13 @@ concurrency:
   group: actualizar
 permissions:
   contents: write # guardar los datos nuevos
-  pages: write # publicar la página
-  id-token: write # lo pide el paso que publica
 jobs:
   actualizar:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.publicar.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
@@ -36,10 +31,35 @@ jobs:
           git add datos web/datos.js
           git diff --staged --quiet || git commit -m "Datos del $(date -u +%Y-%m-%d)"
           git pull -q --rebase && git push
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: web
+  # Va aparte: en el mismo trabajo, GitHub a veces no encuentra lo recién subido.
+  publicar:
+    needs: actualizar
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write # publicar la página
+      id-token: write # lo pide el paso que publica
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
       - id: publicar
-        uses: actions/deploy-pages@v4
-      # Al final y a propósito: si una fuente quedó vieja, GitHub avisa por mail.
+        uses: actions/deploy-pages@v5
+  # Al final y a propósito: si una fuente quedó vieja, GitHub avisa por mail.
+  alarma:
+    needs: publicar
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # con los datos que se acaban de guardar
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
       - run: python -m robot.actualizar --alarma
