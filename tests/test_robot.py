@@ -144,10 +144,10 @@ class Corrida(unittest.TestCase):
         self.assertEqual((codigo, r["ok"], m.call_count), (1, False, 1))
         self.assertIn("Rechazado", r["error"])
 
-    def test_sin_conexion_reintenta_y_prueba_ayer(self):
+    def test_sin_conexion_reintenta_y_termina(self):
         with mock.patch("urllib.request.urlopen", side_effect=OSError("corte")) as m, mock.patch("time.sleep"):
             codigo, r = self.correr()
-        self.assertEqual((codigo, m.call_count), (1, 6))
+        self.assertEqual((codigo, m.call_count), (1, 2))
         self.assertIn("sin conexión", r["error"])
 
     def test_fallo_no_borra_la_corrida_buena(self):
@@ -156,6 +156,44 @@ class Corrida(unittest.TestCase):
         with mock.patch("urllib.request.urlopen", side_effect=OSError("corte")), mock.patch("time.sleep"):
             codigo, r = self.correr()
         self.assertEqual((codigo, r["ok"]), (1, True))
+
+    def a_las(self, hora, dia=31):
+        m = mock.patch("robot.prueba.dt", wraps=dt)
+        falso = m.start()
+        self.addCleanup(m.stop)
+        falso.datetime.now.return_value = dt.datetime(2026, 12, dia, hora, 17, tzinfo=bajar.ARG)
+
+    def test_programado_no_molesta_de_mas(self):
+        import urllib.error
+        self.a_las(20)
+        with mock.patch("urllib.request.urlopen", side_effect=OSError("corte")) as m, mock.patch("time.sleep"):
+            self.assertEqual(self.correr("--programado")[0], 0)  # que no conteste es un resultado, no un error
+            self.correr("--programado")
+            self.assertEqual(m.call_count, 4)
+        with mock.patch("urllib.request.urlopen", side_effect=urllib.error.HTTPError("u", 403, "x", {}, None)) as m:
+            self.assertEqual(self.correr("--programado")[0], 1)
+            self.correr("--programado")
+            self.assertEqual(m.call_count, 1)
+        self.assertEqual([i[1] for i in prueba.leer_intentos(self.d / "resultados")], ["sin conexión", "sin conexión", "rechazado"])
+
+    def test_programado_para_con_el_dato_y_al_terminar(self):
+        self.a_las(20)
+        c = self.d / "otra"
+        c.mkdir()
+        (c / "2026-12-31.json").write_text('{"ok": true, "fresco": true}', encoding="utf-8")
+        self.assertIn("ya está", prueba.motivo_para_no_correr(c, dt.date(2026, 12, 31)))
+        (c / "2026-12-31.json").write_text('{"ok": true, "fresco": false}', encoding="utf-8")
+        self.assertIsNone(prueba.motivo_para_no_correr(c, dt.date(2026, 12, 31)))
+        prueba.anotar(c, dt.datetime(2026, 12, 31, 14), "sin conexión", "a, b")
+        self.assertIsNone(prueba.motivo_para_no_correr(c, dt.date(2027, 1, 6)))
+        self.assertIn("terminó", prueba.motivo_para_no_correr(c, dt.date(2027, 1, 7)))
+
+    def test_a_la_manana_empieza_por_el_de_ayer(self):
+        for hora, esperado in ((8, "sepa_miercoles"), (20, "sepa_jueves")):
+            self.a_las(hora)
+            with mock.patch("robot.bajar.bajar", side_effect=bajar.SinConexion("x")) as m:
+                self.correr()
+            self.assertIn(esperado, m.call_args_list[0].args[0])
 
     def test_direccion_por_dia(self):
         self.assertTrue(bajar.direccion(dt.date(2026, 12, 31)).endswith("sepa_jueves.zip"))

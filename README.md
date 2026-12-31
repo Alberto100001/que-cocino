@@ -1,10 +1,10 @@
 # ¿Qué cocino con lo que tengo? — prueba de precios
 
-Robot que baja una vez por día los precios oficiales de supermercados argentinos
+Robot que baja una vez por día (prueba cada tres horas, porque el servidor anda de a ratos) los precios oficiales de supermercados argentinos
 y comprueba si alcanzan para armar 20 platos.
 
 **Qué hace en cada corrida**
-1. Baja el archivo del día de Precios Claros (Base SEPA, unos 300 MB). Si no está, prueba con el del día anterior.
+1. Baja el archivo del día de Precios Claros (Base SEPA, unos 300 MB). Antes de las 17 empieza por el de ayer, porque el de hoy sale a la tarde.
 2. Reconoce los 69 ingredientes entre los productos y descarta precios absurdos.
 3. Calcula, sucursal por sucursal, qué platos se pueden completar y cuánto cuestan para cuatro.
 4. Guarda un resumen en `resultados/` y reescribe `RESULTADOS.md`. No guarda la base entera.

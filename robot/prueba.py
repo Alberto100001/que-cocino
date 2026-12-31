@@ -120,6 +120,35 @@ def resumir(j, ingredientes, platos):
     return dict(platos=salida, ingredientes=ing)
 
 
+def leer_intentos(carpeta):
+    f = carpeta / "intentos.csv"
+    return [l.split(",", 2) for l in f.read_text(encoding="utf-8").splitlines()[1:]] if f.exists() else []
+
+
+def anotar(carpeta, ahora, que, detalle=""):
+    f = carpeta / "intentos.csv"
+    if not f.exists():
+        f.write_text("cuando,resultado,detalle\n", encoding="utf-8", newline="\n")
+    with open(f, "a", encoding="utf-8", newline="\n") as s:
+        s.write(f"{ahora:%Y-%m-%d %H:%M},{que},{' '.join(detalle.split())}\n")
+
+
+def motivo_para_no_correr(carpeta, hoy):
+    """El robot prueba varias veces por día, porque el servidor anda de a ratos.
+    No molesta de más: para si ya tiene el dato, si lo rechazaron o si terminó la semana."""
+    intentos = leer_intentos(carpeta)
+    if intentos and (hoy - dt.date.fromisoformat(intentos[0][0][:10])).days >= DIAS:
+        return "terminó la semana de prueba"
+    f = carpeta / f"{hoy.isoformat()}.json"
+    if f.exists():
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d["ok"] and d["fresco"]:
+            return "ya está el dato de hoy"
+    if any(i[0][:10] == hoy.isoformat() and i[1] == "rechazado" for i in intentos):
+        return "el servidor rechazó al robot hoy"
+    return None
+
+
 def informe(carpeta):
     """Reescribe RESULTADOS.md con todas las corridas guardadas."""
     dias = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(carpeta.glob("20*.json"))]
@@ -137,6 +166,10 @@ def informe(carpeta):
     dias_ok = len(datos)
     platos_ok = statistics.median_low([d["platos_ok"] for d in reales]) if reales else 0
     lineas += ["", f"**Días con datos frescos:** {dias_ok} (meta: {META_DIAS} de {DIAS}). **Platos completos, día típico:** {platos_ok} (meta: {META_PLATOS} de 20)."]
+    intentos = leer_intentos(carpeta)
+    if intentos:
+        n = collections.Counter(i[1] for i in intentos)
+        lineas += ["", f"**Intentos de lectura:** {len(intentos)}. Con datos: {n['bien']}. Sin respuesta del servidor: {n['sin conexión']}. Rechazados: {n['rechazado']}. Otros problemas: {n['problema']}."]
     if bien:
         u = bien[-1]
         lineas += ["", f"## Platos, con datos del {u['fecha_datos']}" + (" (simulados)" if u.get("simulado") else ""), "",
@@ -153,18 +186,26 @@ def main(args=None):
     a.add_argument("--zip")
     a.add_argument("--salida", default=str(RAIZ / "resultados"))
     a.add_argument("--simulado", action="store_true")
+    a.add_argument("--programado", action="store_true", help="no corre si ya no hace falta, y que el servidor no conteste no cuenta como error")
     a = a.parse_args(args)
     carpeta = Path(a.salida)
     carpeta.mkdir(parents=True, exist_ok=True)
     ingredientes = json.loads((RAIZ / "datos/ingredientes.json").read_text(encoding="utf-8"))
     platos = json.loads((RAIZ / "datos/platos.json").read_text(encoding="utf-8"))
-    hoy = dt.datetime.now(bajar.ARG).date()
+    ahora = dt.datetime.now(bajar.ARG)
+    hoy = ahora.date()
+    no = motivo_para_no_correr(carpeta, hoy) if a.programado else None
+    if no:
+        print("NO HACE FALTA:", no)
+        return 0
     inicio = time.time()
     r = dict(corrida=hoy.isoformat(), ok=False, simulado=a.simulado)
     with tempfile.TemporaryDirectory() as tmp:
-        ruta, errores = a.zip, []
+        ruta, errores, que = a.zip, [], "problema"
         if not ruta:
-            for atras in (0, 1):  # el de hoy se publica a la tarde; si no está, el de ayer
+            # El de hoy sale a la tarde. Antes de esa hora, en su dirección
+            # todavía está el de la semana pasada: conviene empezar por ayer.
+            for atras in (0, 1) if ahora.hour >= 17 else (1, 2):
                 f = hoy - dt.timedelta(days=atras)
                 try:
                     ruta = bajar.bajar(bajar.direccion(f), str(Path(tmp) / "dia.zip"))
@@ -172,6 +213,11 @@ def main(args=None):
                     break
                 except bajar.Rechazado as e:
                     errores.append(f"Rechazado: {e}")
+                    que = "rechazado"
+                    break
+                except bajar.SinConexion as e:  # es el mismo servidor: otro archivo tampoco va a salir
+                    errores.append(str(e))
+                    que = "sin conexión"
                     break
                 except bajar.NoDisponible as e:
                     errores.append(f"{f}: {e}")
@@ -192,9 +238,11 @@ def main(args=None):
     destino = carpeta / f"{hoy.isoformat()}.json"
     if r["ok"] or not destino.exists():
         destino.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    if not a.zip:
+        anotar(carpeta, ahora, "bien" if r["ok"] else que, r.get("error", ""))
     informe(carpeta)
     print("BIEN" if r["ok"] else "FALLÓ", r.get("error") or f"datos del {r['fecha_datos']}, {r['filas']} filas, {r['platos_ok']} platos completos, {r['segundos']} s")
-    return 0 if r["ok"] else 1
+    return 0 if r["ok"] or (a.programado and que == "sin conexión") else 1
 
 
 if __name__ == "__main__":

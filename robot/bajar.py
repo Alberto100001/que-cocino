@@ -33,13 +33,17 @@ class NoDisponible(Exception):
     """No respondió, o lo que mandó no sirve."""
 
 
+class SinConexion(NoDisponible):
+    """El servidor ni siquiera contestó."""
+
+
 def direccion(fecha):
     recurso, dia = ARCHIVOS[fecha.weekday()]
     return f"{BASE}/{recurso}/download/sepa_{dia}.zip"
 
 
-def bajar(url, destino, intentos=3, espera=20, corte=60):
-    ultimo = None
+def bajar(url, destino, intentos=2, espera=20, corte=45):
+    ultimo, clase = None, NoDisponible
     for n in range(intentos):
         try:
             pedido = urllib.request.Request(url, headers={"User-Agent": AGENTE})
@@ -51,11 +55,11 @@ def bajar(url, destino, intentos=3, espera=20, corte=60):
         except urllib.error.HTTPError as e:
             if e.code in (401, 403):
                 raise Rechazado(f"el servidor respondió {e.code}") from e
-            ultimo = f"el servidor respondió {e.code}"
+            ultimo, clase = f"el servidor respondió {e.code}", NoDisponible
         except NoDisponible as e:
-            ultimo = str(e)
+            ultimo, clase = str(e), NoDisponible
         except OSError as e:
-            ultimo = f"sin conexión: {getattr(e, 'reason', e)}"
+            ultimo, clase = f"sin conexión: {getattr(e, 'reason', e)}", SinConexion
         if n + 1 < intentos:
             time.sleep(espera * (n + 1))
-    raise NoDisponible(ultimo)
+    raise clase(ultimo)

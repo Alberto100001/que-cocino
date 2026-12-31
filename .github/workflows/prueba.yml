@@ -3,7 +3,9 @@
 name: Prueba de precios
 on:
   schedule:
-    - cron: "17 23 * * *" # 20:17 en Argentina; el archivo del día sale a la tarde
+    # Cada tres horas: el servidor oficial anda de a ratos. El robot baja un
+    # solo archivo por día y deja de probar cuando lo tiene o si lo rechazan.
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 concurrency:
   group: prueba
@@ -21,14 +23,15 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Correr
         id: correr
-        run: python -m robot.prueba
+        run: python -m robot.prueba --programado
       # También si falló: que el servidor no responda es un resultado de la prueba.
       - name: Guardar el resumen
         if: always() && steps.correr.outcome != 'skipped'
         run: |
-          cat RESULTADOS.md >> "$GITHUB_STEP_SUMMARY"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f RESULTADOS.md ] || exit 0
+          cat RESULTADOS.md >> "$GITHUB_STEP_SUMMARY"
           git add resultados RESULTADOS.md
           git diff --staged --quiet || git commit -m "Prueba del $(date -u +%Y-%m-%d)"
-          git push
+          git pull -q --rebase && git push
