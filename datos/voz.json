@@ -1,0 +1,10 @@
+{
+ "sectores": [
+  {"nombre": "Pedir comida (delivery)", "n": 458, "desde": "septiembre de 2026", "hasta": "diciembre de 2026", "apps": "Rappi y PedidosYa",
+   "temas": [["Entrega y demoras", 39], ["Plata, cobros y cupones", 35], ["Atención cuando hay un problema", 33], ["Pedido mal o incompleto", 22], ["La app falla", 16], ["Precios altos", 6]], "margen": 5,
+   "lectura": "Los tres reclamos que más se repiten son la entrega, la plata y la atención. Un mismo comentario suele juntar más de uno."},
+  {"nombre": "Comprar en la app del súper", "n": 312, "desde": "diciembre de 2019", "hasta": "diciembre de 2026", "apps": "Día, Carrefour, La Anónima, Jumbo, Disco, Coto y ChangoMás",
+   "temas": [["La app falla o no deja entrar", 87], ["Descuentos y cobros", 16], ["Falta alguna función", 8], ["Atención cuando hay un problema", 7], ["Poca variedad o sin stock", 3], ["Precios altos", 2]], "margen": 4,
+   "lectura": "Casi todo el enojo es con la app: no abre, no reconoce la cuenta o se cierra al pagar. No habla de los locales."}],
+ "ficha": ["Opiniones públicas de la App Store de Apple en Argentina: sólo gente con iPhone que decidió opinar.", "Se clasificaron 770 opiniones de una a tres estrellas, elegidas al azar entre las que tienen seis palabras o más. No incluye a los clientes contentos.", "Más de la mitad de las opiniones de súper son de Día, y algunas tienen varios años.", "Los temas los asignó una inteligencia artificial (Claude) leyendo cada opinión. Falta la revisión de una persona.", "Son porcentajes de quejas, no de clientes. No sirven para comparar empresas."]
+}

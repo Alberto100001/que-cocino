@@ -1,0 +1,17 @@
+{
+ "sitios": {
+  "joc": {"nombre": "Just One Cookbook", "url": "https://www.justonecookbook.com", "idioma": "en", "permiso": true},
+  "bapsang": {"nombre": "Korean Bapsang", "url": "https://www.koreanbapsang.com", "idioma": "en", "permiso": true},
+  "enri": {"nombre": "Enri Lemoine", "url": "https://enrilemoine.com", "idioma": "es", "permiso": true}
+ },
+ "platos": {
+  "bulgogi": ["bapsang", 179, "/bulgogi-korean-bbq-beef/"],
+  "bibimbap": ["bapsang", 189, "/bibimbap/"],
+  "arroz_kimchi": ["bapsang", 158, "/kimchi-fried-rice-kimchi-bokkeum-bap/"],
+  "pollo_frito_coreano": ["bapsang", 2522, "/yangnyeom-chicken-korean-fried-chicken/"],
+  "tonkatsu": ["joc", 9316, "/tonkatsu/"],
+  "oyakodon": ["joc", 0, "/oyakodon/"],
+  "curry_japones": ["joc", 25530, "/simple-chicken-curry/"],
+  "arepas_reina": ["enri", 7440, "/2016/11/10/arepa-reina-pepiada-pollo-aguacate/"]
+ }
+}

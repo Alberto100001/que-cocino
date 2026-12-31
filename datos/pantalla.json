@@ -1,0 +1,295 @@
+{
+ "grupos": {
+  "Verdulería": [
+   "papa",
+   "batata",
+   "cebolla",
+   "cebolla_morada",
+   "verdeo",
+   "morron",
+   "zanahoria",
+   "ajo",
+   "zapallo",
+   "zapallito",
+   "espinaca",
+   "repollo",
+   "tomate",
+   "limon",
+   "naranja",
+   "palta",
+   "platano",
+   "cilantro",
+   "choclo",
+   "aji_picante"
+  ],
+  "Carnes y pescados": [
+   "carne_picada",
+   "milanesa_corte",
+   "bife",
+   "guiso_corte",
+   "falda",
+   "matambre",
+   "cerdo_corte",
+   "pollo_pechuga",
+   "pollo_pata",
+   "pescado_blanco",
+   "langostinos",
+   "calamar",
+   "chorizo_colorado",
+   "panceta"
+  ],
+  "Heladera": [
+   "huevo",
+   "leche",
+   "manteca",
+   "muzzarella",
+   "queso_rallado",
+   "tapas_empanada",
+   "levadura",
+   "kimchi"
+  ],
+  "Almacén": [
+   "harina",
+   "harina_garbanzo",
+   "harina_arepas",
+   "arroz",
+   "lentejas",
+   "porotos_alubia",
+   "porotos_negros",
+   "maiz_blanco",
+   "pan_rallado",
+   "fecula",
+   "tomate_triturado",
+   "aceitunas"
+  ],
+  "Condimentos": [
+   "aceite",
+   "azucar",
+   "oregano",
+   "pimenton",
+   "comino",
+   "pimienta",
+   "caldo",
+   "mayonesa",
+   "ketchup",
+   "miel",
+   "salsa_inglesa",
+   "soja",
+   "aceite_sesamo",
+   "gochujang",
+   "curry"
+  ]
+ },
+ "cortos": {
+  "milanesa_corte": "Nalga o cuadrada",
+  "bife": "Bife o cuadril",
+  "guiso_corte": "Roast beef u osobuco",
+  "falda": "Falda o vacío",
+  "cerdo_corte": "Bife de cerdo",
+  "pollo_pechuga": "Pechuga de pollo",
+  "pollo_pata": "Pata muslo",
+  "pescado_blanco": "Filet de pescado",
+  "langostinos": "Langostinos",
+  "calamar": "Calamar",
+  "harina_arepas": "Harina para arepas",
+  "porotos_alubia": "Porotos alubia",
+  "zapallito": "Zapallito",
+  "pan_rallado": "Pan rallado",
+  "tomate_triturado": "Puré de tomate",
+  "muzzarella": "Muzzarella",
+  "aceite": "Aceite",
+  "gochujang": "Gochujang",
+  "curry": "Curry",
+  "caldo": "Caldo en cubos",
+  "tomate": "Tomate",
+  "huevo": "Huevos",
+  "cebolla": "Cebolla",
+  "verdeo": "Cebolla de verdeo",
+  "queso_rallado": "Queso rallado"
+ },
+ "siempre": [
+  "aceite",
+  "azucar",
+  "oregano",
+  "pimenton",
+  "comino",
+  "pimienta"
+ ],
+ "contables": {
+  "papa": [
+   "papa",
+   "papas",
+   1,
+   180
+  ],
+  "batata": [
+   "batata",
+   "batatas",
+   1,
+   250
+  ],
+  "cebolla": [
+   "cebolla",
+   "cebollas",
+   1,
+   150
+  ],
+  "cebolla_morada": [
+   "cebolla morada",
+   "cebollas moradas",
+   1,
+   150
+  ],
+  "morron": [
+   "morrón",
+   "morrones",
+   0,
+   200
+  ],
+  "zanahoria": [
+   "zanahoria",
+   "zanahorias",
+   1,
+   120
+  ],
+  "zapallito": [
+   "zapallito",
+   "zapallitos",
+   0,
+   200
+  ],
+  "tomate": [
+   "tomate",
+   "tomates",
+   0,
+   150
+  ],
+  "limon": [
+   "limón",
+   "limones",
+   0,
+   100
+  ],
+  "naranja": [
+   "naranja",
+   "naranjas",
+   1,
+   180
+  ],
+  "palta": [
+   "palta",
+   "paltas",
+   1,
+   200
+  ],
+  "platano": [
+   "plátano",
+   "plátanos",
+   0,
+   250
+  ],
+  "choclo": [
+   "choclo",
+   "choclos",
+   0,
+   250
+  ],
+  "aji_picante": [
+   "ají picante",
+   "ajíes picantes",
+   0,
+   10
+  ],
+  "ajo": [
+   "diente de ajo",
+   "dientes de ajo",
+   0,
+   5
+  ],
+  "caldo": [
+   "cubo de caldo",
+   "cubos de caldo",
+   0,
+   10
+  ]
+ },
+ "cucharada": {
+  "aceite": 15,
+  "soja": 15,
+  "aceite_sesamo": 15,
+  "salsa_inglesa": 15,
+  "azucar": 12.5,
+  "miel": 20,
+  "ketchup": 17,
+  "mayonesa": 15,
+  "gochujang": 18,
+  "curry": 7.5,
+  "oregano": 3,
+  "pimenton": 7.5,
+  "comino": 7.5,
+  "pimienta": 7.5,
+  "manteca": 14
+ },
+ "taza": {
+  "arroz": 200,
+  "harina": 125,
+  "harina_garbanzo": 120,
+  "harina_arepas": 150,
+  "lentejas": 200,
+  "pan_rallado": 110,
+  "fecula": 120,
+  "porotos_alubia": 190,
+  "porotos_negros": 190,
+  "maiz_blanco": 190,
+  "leche": 240
+ },
+ "envase": {
+  "aceite": 1000,
+  "huevo": 12,
+  "tapas_empanada": 12,
+  "manteca": 200,
+  "queso_rallado": 120,
+  "pan_rallado": 500,
+  "lentejas": 500,
+  "tomate_triturado": 520,
+  "mayonesa": 500,
+  "ajo": 40,
+  "verdeo": 120,
+  "espinaca": 350,
+  "cilantro": 40,
+  "aji_picante": 15,
+  "levadura": 50,
+  "kimchi": 400,
+  "harina_garbanzo": 500,
+  "porotos_alubia": 500,
+  "porotos_negros": 500,
+  "maiz_blanco": 500,
+  "fecula": 500,
+  "aceitunas": 200,
+  "soja": 150,
+  "aceite_sesamo": 150,
+  "salsa_inglesa": 150,
+  "gochujang": 500,
+  "miel": 500,
+  "ketchup": 500,
+  "oregano": 25,
+  "pimenton": 25,
+  "comino": 25,
+  "pimienta": 25,
+  "curry": 25,
+  "caldo": 60,
+  "panceta": 100,
+  "chorizo_colorado": 200
+ },
+ "sin_hornalla": {
+  "faina": [
+   "horno"
+  ],
+  "matambre_horno": [
+   "horno"
+  ],
+  "pizza": [
+   "horno"
+  ]
+ }
+}

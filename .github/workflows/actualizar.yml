@@ -1,0 +1,45 @@
+# Mantiene la página al día sin que nadie la toque: lee las fuentes oficiales,
+# controla que lo leído tenga sentido, guarda y publica.
+name: Actualizar los datos
+on:
+  schedule:
+    # Lunes y jueves. El INDEC, la Ciudad y el IPCVA publican una vez por mes,
+    # en días distintos: así el dato nuevo entra a los pocos días de salir.
+    - cron: "23 13 * * 1,4"
+  workflow_dispatch:
+concurrency:
+  group: actualizar
+permissions:
+  contents: write # guardar los datos nuevos
+  pages: write # publicar la página
+  id-token: write # lo pide el paso que publica
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python -m robot.actualizar
+      # Si algo no cierra, no se guarda ni se publica: queda lo anterior.
+      - run: python -m unittest discover -s tests
+      - name: Guardar los datos nuevos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos web/datos.js
+          git diff --staged --quiet || git commit -m "Datos del $(date -u +%Y-%m-%d)"
+          git pull -q --rebase && git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - id: publicar
+        uses: actions/deploy-pages@v4
+      # Al final y a propósito: si una fuente quedó vieja, GitHub avisa por mail.
+      - run: python -m robot.actualizar --alarma

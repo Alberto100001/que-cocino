@@ -1,0 +1,768 @@
+{
+ "regiones": {
+  "CABA": "Ciudad de Buenos Aires",
+  "GBA": "Gran Buenos Aires",
+  "PAMPEANA": "Pampeana (Córdoba, Santa Fe, resto de Buenos Aires, La Pampa, Entre Ríos)",
+  "NEA": "Noreste",
+  "NOA": "Noroeste",
+  "CUYO": "Cuyo",
+  "PATAGONIA": "Patagonia"
+ },
+ "precios": {
+  "carne_picada": {
+   "GBA": [
+    10.6334,
+    14.802,
+    [
+     "INDEC, noviembre de 2026",
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    10.119,
+    16.771,
+    [
+     "INDEC, noviembre de 2026",
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "NEA": [
+    10.946,
+    10.946,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NOA": [
+    12.3471,
+    12.3471,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CUYO": [
+    10.1389,
+    10.1389,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PATAGONIA": [
+    14.0236,
+    14.0236,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    10.812,
+    15.0014,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026",
+     "IPCVA, noviembre de 2026"
+    ]
+   ]
+  },
+  "milanesa_corte": {
+   "GBA": [
+    19.176,
+    21.7162,
+    [
+     "INDEC, noviembre de 2026",
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    19.176,
+    23.2319,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026",
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    19.604,
+    22.224,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ]
+  },
+  "guiso_corte": {
+   "GBA": [
+    11.62,
+    17.343,
+    [
+     "INDEC, noviembre de 2026",
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    11.62,
+    18.3431,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026",
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    10.969,
+    18.851,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ]
+  },
+  "pescado_blanco": {
+   "GBA": [
+    15.0525,
+    15.0525,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ]
+  },
+  "papa": {
+   "GBA": [
+    2.2809,
+    2.2809,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    2.2023,
+    2.2023,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NEA": [
+    2.105,
+    2.105,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NOA": [
+    1.6764,
+    1.6764,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CUYO": [
+    2.0791,
+    2.0791,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PATAGONIA": [
+    3.425,
+    3.425,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    3.1934,
+    3.1934,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "batata": {
+   "GBA": [
+    3.568,
+    3.568,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    3.6923,
+    3.6923,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "cebolla": {
+   "GBA": [
+    2.3463,
+    2.3463,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    2.5107,
+    2.5107,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "zapallo": {
+   "GBA": [
+    4.2307,
+    4.2307,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    4.4355,
+    4.4355,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "tomate": {
+   "GBA": [
+    4.1458,
+    4.1458,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    4.4877,
+    4.7077,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "limon": {
+   "GBA": [
+    2.1258,
+    2.1258,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    2.3432,
+    2.3432,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "naranja": {
+   "GBA": [
+    1.171,
+    1.171,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    1.3334,
+    1.3334,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "harina": {
+   "GBA": [
+    1.1455,
+    1.1455,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    1.214,
+    1.214,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NEA": [
+    1.1416,
+    1.1416,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NOA": [
+    1.1106,
+    1.1106,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CUYO": [
+    1.1157,
+    1.1157,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PATAGONIA": [
+    1.3502,
+    1.3502,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    1.1324,
+    1.1324,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "arroz": {
+   "GBA": [
+    2.0854,
+    2.0854,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    2.2986,
+    2.2986,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NEA": [
+    1.8832,
+    1.8832,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NOA": [
+    1.9711,
+    1.9711,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CUYO": [
+    2.1847,
+    2.1847,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PATAGONIA": [
+    2.8572,
+    2.8572,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    1.9425,
+    1.9425,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "huevo": {
+   "GBA": [
+    345.63,
+    345.63,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    340.2533,
+    340.2533,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NEA": [
+    294.6408,
+    294.6408,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NOA": [
+    294.3833,
+    294.3833,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CUYO": [
+    324.9992,
+    324.9992,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PATAGONIA": [
+    400.8367,
+    400.8367,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    350.305,
+    350.305,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "leche": {
+   "GBA": [
+    2.1636,
+    2.1636,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    2.2436,
+    2.2436,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NEA": [
+    2.2978,
+    2.2978,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NOA": [
+    2.1714,
+    2.1714,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CUYO": [
+    2.2311,
+    2.2311,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PATAGONIA": [
+    2.3929,
+    2.3929,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    2.1242,
+    2.1242,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "manteca": {
+   "GBA": [
+    24.1028,
+    24.1028,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    22.1895,
+    22.1895,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "azucar": {
+   "GBA": [
+    1.6255,
+    1.6255,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    1.6248,
+    1.6248,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NEA": [
+    1.5473,
+    1.5473,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NOA": [
+    1.4224,
+    1.4224,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CUYO": [
+    1.5837,
+    1.5837,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PATAGONIA": [
+    1.8794,
+    1.8794,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    1.5747,
+    1.5747,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "aceite": {
+   "GBA": [
+    4.7348,
+    4.7348,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    4.8865,
+    4.8865,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NEA": [
+    4.7343,
+    4.7343,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "NOA": [
+    4.6542,
+    4.6542,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CUYO": [
+    4.6763,
+    4.6763,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "PATAGONIA": [
+    5.0543,
+    5.0543,
+    [
+     "INDEC, noviembre de 2026"
+    ]
+   ],
+   "CABA": [
+    4.8309,
+    4.8309,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "morron": {
+   "CABA": [
+    5.5436,
+    5.5436,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "zanahoria": {
+   "CABA": [
+    2.2254,
+    2.2254,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "zapallito": {
+   "CABA": [
+    2.4675,
+    2.4675,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "lentejas": {
+   "CABA": [
+    4.868,
+    4.868,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "pan_rallado": {
+   "CABA": [
+    3.5214,
+    3.5214,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "tapas_empanada": {
+   "CABA": [
+    191.57,
+    191.57,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "tomate_triturado": {
+   "CABA": [
+    4.6513,
+    4.6513,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "queso_rallado": {
+   "CABA": [
+    48.931,
+    48.931,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "mayonesa": {
+   "CABA": [
+    5.6507,
+    5.6507,
+    [
+     "Ciudad de Buenos Aires, noviembre de 2026"
+    ]
+   ]
+  },
+  "bife": {
+   "CABA": [
+    18.556,
+    21.382,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "GBA": [
+    18.556,
+    21.382,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    17.724,
+    22.343,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ]
+  },
+  "falda": {
+   "CABA": [
+    11.584,
+    16.631,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "GBA": [
+    11.584,
+    16.631,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    13.222,
+    17.691,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ]
+  },
+  "matambre": {
+   "CABA": [
+    17.818,
+    17.818,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "GBA": [
+    17.818,
+    17.818,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ],
+   "PAMPEANA": [
+    19.746,
+    21.561,
+    [
+     "IPCVA, noviembre de 2026"
+    ]
+   ]
+  }
+ },
+ "fuentes": [
+  {
+   "id": "INDEC",
+   "nombre": "INDEC",
+   "detalle": "precios al consumidor e inflación por región",
+   "mes": "noviembre de 2026",
+   "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_ipc_precios_promedio.xls"
+  },
+  {
+   "id": "Ciudad",
+   "nombre": "Instituto de Estadística y Censos de la Ciudad de Buenos Aires",
+   "detalle": "precios medios de alimentos",
+   "mes": "noviembre de 2026",
+   "url": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+  },
+  {
+   "id": "IPCVA",
+   "nombre": "IPCVA",
+   "detalle": "cortes de carne en AMBA, Rosario y Córdoba",
+   "mes": "noviembre de 2026",
+   "url": "https://api.carneargentina.org.ar/web/uploads/globals/1/Informe%20Mensual%20de%20Precios%20NOV26%20Final_compressed.pdf"
+  }
+ ]
+}

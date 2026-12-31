@@ -1,0 +1,10 @@
+/* el avatar y su globo de diálogo */
+.yo{display:grid;grid-template-columns:176px minmax(0,1fr);gap:26px;align-items:end;padding:20px 0 24px}
+.yo-cara{display:block;position:relative;aspect-ratio:350/520}.yo-cara img,.yo-cara canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.yo-cara.vivo img{visibility:hidden}.yo-cara svg{position:absolute;left:30%;bottom:0;width:40%;height:auto;aspect-ratio:1}
+.globo{position:relative;background:var(--papel);border-radius:24px;padding:24px 30px;align-self:center;justify-self:start;max-width:100%}
+.globo::before{content:"";position:absolute;left:-20px;bottom:38px;border:12px solid transparent;border-right-color:var(--papel);border-left:0;border-right-width:22px}
+.globo h1{font-size:clamp(1.9rem,4vw,2.9rem)}.globo p{font-size:1.15rem;color:var(--suave);margin-top:8px;max-width:58ch}.globo p:first-child{margin-top:0;color:var(--tinta)}
+.yo.chico{grid-template-columns:104px minmax(0,1fr);gap:22px;padding:14px 0 18px}.yo.chico .globo{padding:14px 22px}.yo.chico .globo::before{bottom:22px}
+@media (prefers-reduced-motion:no-preference){.yo.habla .yo-cara{animation:asiente .45s}}
+@keyframes asiente{40%{transform:translateY(6px) rotate(1.500deg)}}
+@media (max-width:760px){.yo{grid-template-columns:96px minmax(0,1fr);gap:18px;padding:14px 0 18px}.globo{padding:16px 18px;border-radius:20px}.globo::before{bottom:24px;left:-15px;border-width:9px;border-left:0;border-right-width:16px}.globo h1{font-size:1.5rem}.globo p{font-size:1.02rem}.yo.chico{grid-template-columns:74px minmax(0,1fr);gap:18px}}

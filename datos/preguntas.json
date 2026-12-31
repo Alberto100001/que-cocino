@@ -1,0 +1,481 @@
+{
+ "temas": {
+  "bien": [
+   "Que salga bien",
+   "Getting it right"
+  ],
+  "elegir": [
+   "Qué usar",
+   "What to use"
+  ],
+  "guardar": [
+   "Guardar",
+   "Storing"
+  ],
+  "seguridad": [
+   "Comer seguro",
+   "Eating safely"
+  ]
+ },
+ "actualizado": "2026-12-31",
+ "lista": [
+  {
+   "id": 14256,
+   "platos": [
+    "pizza"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Por qué la pizza me queda aguada?",
+    "Why does my pizza turn out watery?"
+   ],
+   "r": [
+    "Casi siempre es el queso. Usá muzzarella seca. Si es fresca, cortala en fetas en vez de rallarla y secala con papel de cocina antes de ponerla.",
+    "It is usually the cheese. Use dry mozzarella. If it is fresh, slice it instead of grating it and pat it dry first."
+   ],
+   "vistas": 139758
+  },
+  {
+   "id": 73286,
+   "platos": [
+    "pizza"
+   ],
+   "tema": "bien",
+   "p": [
+    "La masa me queda pesada. ¿Cómo la hago más aireada?",
+    "My dough comes out dense. How do I make it airier?"
+   ],
+   "r": [
+    "Dejala descansar otra vez después de estirarla, antes de hornear. Al estirarla se le va el aire y necesita un rato para recuperarlo.",
+    "Let it rest again after stretching, before baking. Stretching pushes the air out and it needs time to recover."
+   ],
+   "vistas": 32897
+  },
+  {
+   "id": 94814,
+   "platos": [
+    "noquis"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Por qué los ñoquis me quedan pegajosos?",
+    "Why do my gnocchi get sticky?"
+   ],
+   "r": [
+    "Porque la papa tiene mucha agua. Un cocinero que los hizo dos años en un restaurante la hornea entera en vez de hervirla, para que se seque.",
+    "The potato holds too much water. A cook who made them for two years in a restaurant bakes it whole instead of boiling it, so it dries out."
+   ],
+   "vistas": 15492
+  },
+  {
+   "id": 19461,
+   "platos": [
+    "noquis"
+   ],
+   "tema": "guardar",
+   "p": [
+    "¿Puedo guardar los ñoquis crudos en la heladera?",
+    "Can I keep raw gnocchi in the fridge?"
+   ],
+   "r": [
+    "Sí, un día, separados entre sí y bien tapados. Para más tiempo, congelalos en una bandeja y después pasalos a una bolsa.",
+    "Yes, for a day, spaced apart and well covered. For longer, freeze them on a tray and then move them to a bag."
+   ],
+   "vistas": 87777
+  },
+  {
+   "id": 45300,
+   "platos": [
+    "noquis"
+   ],
+   "tema": "guardar",
+   "p": [
+    "¿Cómo los congelo sin que se arruinen?",
+    "How do I freeze them without ruining them?"
+   ],
+   "r": [
+    "Van directo del freezer al agua hirviendo. No los descongeles antes.",
+    "They go straight from the freezer into boiling water. Do not thaw them first."
+   ],
+   "vistas": 12160
+  },
+  {
+   "id": 122880,
+   "platos": [
+    "guiso_lentejas"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Es verdad que salar las lentejas las endurece?",
+    "Is it true that salting lentils makes them tough?"
+   ],
+   "r": [
+    "A quien dio la respuesta más votada nunca le pasó: les pone un poco de sal desde el principio. Eso sí, poca, para no pasarse.",
+    "The top answer says it never happened to them: they add a little salt from the start. Just a little, so it does not end up too salty."
+   ],
+   "vistas": 13678
+  },
+  {
+   "id": 28523,
+   "platos": [
+    "curry_japones",
+    "guiso_lentejas",
+    "locro",
+    "pabellon"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿La carne de guiso se puede pasar de cocción?",
+    "Can stewing beef be overcooked?"
+   ],
+   "r": [
+    "Mientras esté cubierta de líquido no se endurece: primero se ablanda y después se deshace. Sacala cuando se corta sin esfuerzo.",
+    "As long as it is covered in liquid it will not get tough: first it softens, then it falls apart. Take it out when it cuts easily."
+   ],
+   "vistas": 277407
+  },
+  {
+   "id": 41742,
+   "platos": [
+    "locro",
+    "pabellon"
+   ],
+   "tema": "seguridad",
+   "p": [
+    "¿Es seguro dejar los porotos en remojo 24 horas fuera de la heladera?",
+    "Is it safe to soak beans for 24 hours outside the fridge?"
+   ],
+   "r": [
+    "El riesgo es bajo, pero lo recomendado es hacerlo en la heladera. Si estás apurado: hervilos 2 minutos, apagá y dejalos 1 hora tapados.",
+    "The risk is low, but soaking in the fridge is recommended. In a hurry: boil for 2 minutes, turn off and leave covered for 1 hour."
+   ],
+   "vistas": 373170
+  },
+  {
+   "id": 53985,
+   "platos": [
+    "pabellon"
+   ],
+   "tema": "seguridad",
+   "p": [
+    "¿Tiro el agua del remojo de los porotos negros?",
+    "Should I throw away the black beans' soaking water?"
+   ],
+   "r": [
+    "Podés tirarla o usarla. Lo que importa es que hiervan de verdad: 10 minutos como mínimo, y 30 para quedarse tranquilo.",
+    "You can throw it away or use it. What matters is a real boil: at least 10 minutes, and 30 to be on the safe side."
+   ],
+   "vistas": 14129
+  },
+  {
+   "id": 11352,
+   "platos": [
+    "matambre_horno"
+   ],
+   "tema": "elegir",
+   "p": [
+    "¿Qué aceite o grasa deja las papas más crocantes?",
+    "Which oil or fat makes the crispiest roast potatoes?"
+   ],
+   "r": [
+    "Pesa más la técnica que la grasa. Elegí una que te guste y que no se queme a la temperatura del horno.",
+    "Technique matters more than the fat. Pick one you like that will not burn at your oven temperature."
+   ],
+   "vistas": 142116
+  },
+  {
+   "id": 96680,
+   "platos": [
+    "matambre_horno"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Cómo hago para que las papas al horno queden crocantes?",
+    "How do I get crispy potatoes in the oven?"
+   ],
+   "r": [
+    "Hervilas antes hasta que estén casi listas, escurrilas y sacudilas en la olla. Los bordes ásperos son los que se doran.",
+    "Boil them first until almost done, drain and shake them in the pot. The rough edges are what turns golden."
+   ],
+   "vistas": 3755
+  },
+  {
+   "id": 16843,
+   "platos": [
+    "milanesa_pure",
+    "tonkatsu"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Por qué no se pega el pan rallado?",
+    "Why won't the breadcrumbs stick?"
+   ],
+   "r": [
+    "Porque falta la harina. El orden es harina, huevo y pan rallado: cada capa se agarra de la anterior. Y nada de aceite en el rebozado.",
+    "Flour is missing. The order is flour, egg, breadcrumbs: each layer holds on to the previous one. And no oil in the coating."
+   ],
+   "vistas": 49215
+  },
+  {
+   "id": 63673,
+   "platos": [
+    "milanesa_pure",
+    "tonkatsu"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Cómo empano para que no se despegue?",
+    "How do I bread meat so the coating stays on?"
+   ],
+   "r": [
+    "Con capas finas. Sacudí lo que sobra en cada paso, dejá escurrir el huevo y dales un rato de descanso antes de cocinar.",
+    "Keep the layers thin. Shake off the extra at each step, let the egg drip and rest the meat for a while before cooking."
+   ],
+   "vistas": 7897
+  },
+  {
+   "id": 36045,
+   "platos": [
+    "milanesa_pure",
+    "tonkatsu"
+   ],
+   "tema": "elegir",
+   "p": [
+    "No tengo huevo. ¿Con qué lo reemplazo?",
+    "I have no eggs. What can I use instead?"
+   ],
+   "r": [
+    "No hace falta reemplazarlo: hay rebozados que no lo llevan, como uno de harina sola o una pasta tipo tempura.",
+    "You do not need a substitute: some coatings have no egg, such as plain flour or a tempura-style batter."
+   ],
+   "vistas": 62036
+  },
+  {
+   "id": 4495,
+   "platos": [
+    "milanesa_pure"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Cómo logro un puré bien suave?",
+    "How do I get a silky mash?"
+   ],
+   "r": [
+    "Pasá las papas por un colador muy fino después de pisarlas, y recién ahí sumá la manteca derretida y el líquido.",
+    "Push the mashed potatoes through a very fine sieve, and only then add the melted butter and the liquid."
+   ],
+   "vistas": 6500
+  },
+  {
+   "id": 47670,
+   "platos": [
+    "bulgogi"
+   ],
+   "tema": "elegir",
+   "p": [
+    "¿Qué corte uso para cortar la carne bien fina?",
+    "Which cut should I use for thin slices of beef?"
+   ],
+   "r": [
+    "Cuadril o lomo: son tiernos y sin nervios. Metela un rato en el freezer, hasta que empiece a endurecerse, y se corta mucho mejor.",
+    "Sirloin or tenderloin: tender and without gristle. Put it in the freezer until it starts to firm up and it slices much better."
+   ],
+   "vistas": 38937
+  },
+  {
+   "id": 108672,
+   "platos": [
+    "bibimbap",
+    "pollo_frito_coreano"
+   ],
+   "tema": "elegir",
+   "p": [
+    "¿Puedo cambiar el gochujang por otra pasta picante de porotos?",
+    "Can I swap gochujang for another spicy bean paste?"
+   ],
+   "r": [
+    "Por la china (doubanjiang), no: es más salada y tiene trozos. El gochujang es suave, un poco dulce y ácido.",
+    "Not for the Chinese one (doubanjiang): it is saltier and chunky. Gochujang is smooth, slightly sweet and tangy."
+   ],
+   "vistas": 6126
+  },
+  {
+   "id": 24238,
+   "platos": [
+    "pollo_frito_coreano"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Cuál es el secreto para que quede tan crocante?",
+    "What makes it so crispy?"
+   ],
+   "r": [
+    "La doble fritura. Pesa más la técnica que los ingredientes del rebozado.",
+    "Frying it twice. The technique matters more than what is in the coating."
+   ],
+   "vistas": 1690
+  },
+  {
+   "id": 51655,
+   "platos": [
+    "arroz_kimchi"
+   ],
+   "tema": "elegir",
+   "p": [
+    "¿Qué le ponen en los restaurantes que a mí me falta?",
+    "What do restaurants add that I am missing?"
+   ],
+   "r": [
+    "Para la respuesta más votada, aceite de sésamo tostado: sin eso, dice, no es arroz salteado.",
+    "Toasted sesame oil, according to the top answer: without it, they say, it is not fried rice."
+   ],
+   "vistas": 26857
+  },
+  {
+   "id": 81253,
+   "platos": [
+    "arroz_kimchi"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Por qué sale mejor con arroz del día anterior?",
+    "Why does it work better with day-old rice?"
+   ],
+   "r": [
+    "Porque está más seco, y entonces se dora en vez de hervirse. No hace falta que sea viejo: alcanza con que esté frío y suelto.",
+    "Because it is drier, so it fries instead of steaming. It does not have to be old: cold and loose is enough."
+   ],
+   "vistas": 1966
+  },
+  {
+   "id": 110488,
+   "platos": [
+    "oyakodon"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Cómo corto finito el muslo de pollo?",
+    "How do I slice chicken thighs thinly?"
+   ],
+   "r": [
+    "Con un cuchillo bien afilado y en contra de la fibra. Si lo ponés un rato en el freezer, se corta mejor.",
+    "With a sharp knife and against the grain. A while in the freezer makes it easier."
+   ],
+   "vistas": 5719
+  },
+  {
+   "id": 28161,
+   "platos": [
+    "curry_japones"
+   ],
+   "tema": "elegir",
+   "p": [
+    "¿Qué verduras lleva el curry japonés?",
+    "Which vegetables go in a Japanese curry?"
+   ],
+   "r": [
+    "Cebolla, zanahoria y papa son las de siempre. También van bien la batata, el zapallo y hasta la manzana.",
+    "Onion, carrot and potato are the classics. Sweet potato, squash and even apple also work well."
+   ],
+   "vistas": 108325
+  },
+  {
+   "id": 41826,
+   "platos": [
+    "curry_japones"
+   ],
+   "tema": "bien",
+   "p": [
+    "Me quedó líquido. ¿Cómo lo espeso?",
+    "It came out runny. How do I thicken it?"
+   ],
+   "r": [
+    "Derretí manteca, sumá la misma cantidad de harina, dorala y agregala a la olla. Cuanto más oscura, menos espesa.",
+    "Melt butter, add the same amount of flour, brown it and stir it into the pot. The darker it gets, the less it thickens."
+   ],
+   "vistas": 39497
+  },
+  {
+   "id": 7186,
+   "platos": [
+    "ceviche_clasico",
+    "ceviche_mixto",
+    "ceviche_langostinos"
+   ],
+   "tema": "seguridad",
+   "p": [
+    "¿El limón cocina el pescado?",
+    "Does lime juice cook the fish?"
+   ],
+   "r": [
+    "No como el calor: cambia la textura, pero no mata igual a los parásitos ni a las bacterias. Por eso conviene pescado que haya estado congelado.",
+    "Not like heat does: it changes the texture but does not kill parasites or bacteria as well. That is why previously frozen fish is safer."
+   ],
+   "vistas": 7653
+  },
+  {
+   "id": 32690,
+   "platos": [
+    "ceviche_mixto"
+   ],
+   "tema": "bien",
+   "p": [
+    "¿Cómo hago para que el calamar no quede como goma?",
+    "How do I keep squid from turning rubbery?"
+   ],
+   "r": [
+    "Muy poco tiempo o mucho. Un minuto, o una cocción larga y lenta. Lo del medio es lo que lo endurece.",
+    "Cook it very briefly or for a long time. One minute, or a long slow simmer. Anything in between makes it tough."
+   ],
+   "vistas": 178877
+  },
+  {
+   "id": 38241,
+   "platos": [
+    "pabellon"
+   ],
+   "tema": "elegir",
+   "p": [
+    "¿Cómo sé si el plátano está maduro para freír?",
+    "How do I know a plantain is ripe enough to fry?"
+   ],
+   "r": [
+    "Tiene que ceder al apretarlo, sin estar blando del todo. Si todavía le falta, cortalo en rodajas de menos de 1 cm.",
+    "It should give when you press it, without being mushy. If it is not there yet, slice it thinner than 1 cm."
+   ],
+   "vistas": 16433
+  },
+  {
+   "id": 77662,
+   "platos": [
+    "arepas_reina"
+   ],
+   "tema": "elegir",
+   "p": [
+    "¿Qué harina es la de las arepas?",
+    "What is arepa flour?"
+   ],
+   "r": [
+    "Es harina de maíz precocida. No es la misma que se usa para las tortillas mexicanas.",
+    "It is pre-cooked corn flour. It is not the same one used for Mexican tortillas."
+   ],
+   "vistas": 4571
+  },
+  {
+   "id": 24601,
+   "platos": [
+    "arepas_reina"
+   ],
+   "tema": "guardar",
+   "p": [
+    "¿Dejar el carozo evita que la palta se ponga negra?",
+    "Does leaving the stone in stop avocado from browning?"
+   ],
+   "r": [
+    "No, es un mito. Lo que la oscurece es el aire: cubrila con film bien pegado, sin espacio en el medio.",
+    "No, that is a myth. Air is what browns it: cover it with cling film pressed right onto the surface."
+   ],
+   "vistas": 8391
+  }
+ ]
+}

@@ -1,0 +1,748 @@
+{
+ "ingredientes": {
+  "carne_picada": "ground beef",
+  "milanesa_corte": "thin beef cutlets",
+  "bife": "beef steak",
+  "guiso_corte": "stewing beef",
+  "falda": "flank steak",
+  "matambre": "matambre (thin flank)",
+  "cerdo_corte": "pork loin steaks",
+  "pollo_pechuga": "chicken breast",
+  "pollo_pata": "chicken thighs",
+  "pescado_blanco": "white fish fillet",
+  "langostinos": "prawns",
+  "calamar": "squid",
+  "chorizo_colorado": "cured chorizo",
+  "panceta": "bacon",
+  "papa": "potatoes",
+  "batata": "sweet potatoes",
+  "cebolla": "onions",
+  "cebolla_morada": "red onions",
+  "verdeo": "spring onion",
+  "morron": "red pepper",
+  "zanahoria": "carrots",
+  "ajo": "garlic",
+  "zapallo": "pumpkin",
+  "zapallito": "zucchini",
+  "espinaca": "spinach",
+  "repollo": "cabbage",
+  "tomate": "tomatoes",
+  "limon": "lemons",
+  "naranja": "oranges",
+  "palta": "avocados",
+  "platano": "plantains",
+  "cilantro": "cilantro",
+  "choclo": "corn on the cob",
+  "aji_picante": "hot chili",
+  "huevo": "eggs",
+  "leche": "milk",
+  "manteca": "butter",
+  "muzzarella": "mozzarella",
+  "queso_rallado": "grated cheese",
+  "tapas_empanada": "empanada wrappers",
+  "levadura": "fresh yeast",
+  "kimchi": "kimchi",
+  "harina": "wheat flour",
+  "harina_garbanzo": "chickpea flour",
+  "harina_arepas": "arepa corn flour",
+  "arroz": "rice",
+  "lentejas": "lentils",
+  "porotos_alubia": "white beans",
+  "porotos_negros": "black beans",
+  "maiz_blanco": "dried white corn",
+  "pan_rallado": "breadcrumbs",
+  "fecula": "corn starch",
+  "tomate_triturado": "crushed tomatoes",
+  "aceitunas": "olives",
+  "aceite": "oil",
+  "azucar": "sugar",
+  "oregano": "oregano",
+  "pimenton": "paprika",
+  "comino": "cumin",
+  "pimienta": "pepper",
+  "caldo": "stock cubes",
+  "mayonesa": "mayonnaise",
+  "ketchup": "ketchup",
+  "miel": "honey",
+  "salsa_inglesa": "Worcestershire sauce",
+  "soja": "soy sauce",
+  "aceite_sesamo": "sesame oil",
+  "gochujang": "gochujang",
+  "curry": "curry powder"
+ },
+ "contables": {
+  "papa": [
+   "potato",
+   "potatoes"
+  ],
+  "batata": [
+   "sweet potato",
+   "sweet potatoes"
+  ],
+  "cebolla": [
+   "onion",
+   "onions"
+  ],
+  "cebolla_morada": [
+   "red onion",
+   "red onions"
+  ],
+  "morron": [
+   "red pepper",
+   "red peppers"
+  ],
+  "zanahoria": [
+   "carrot",
+   "carrots"
+  ],
+  "zapallito": [
+   "zucchini",
+   "zucchini"
+  ],
+  "tomate": [
+   "tomato",
+   "tomatoes"
+  ],
+  "limon": [
+   "lemon",
+   "lemons"
+  ],
+  "naranja": [
+   "orange",
+   "oranges"
+  ],
+  "palta": [
+   "avocado",
+   "avocados"
+  ],
+  "platano": [
+   "plantain",
+   "plantains"
+  ],
+  "choclo": [
+   "ear of corn",
+   "ears of corn"
+  ],
+  "aji_picante": [
+   "hot chili",
+   "hot chilies"
+  ],
+  "ajo": [
+   "clove of garlic",
+   "cloves of garlic"
+  ],
+  "caldo": [
+   "stock cube",
+   "stock cubes"
+  ]
+ },
+ "grupos": {
+  "Verdulería": "Fruit and veg",
+  "Carnes y pescados": "Meat and fish",
+  "Heladera": "Fridge",
+  "Almacén": "Pantry",
+  "Condimentos": "Seasonings"
+ },
+ "regiones": {
+  "CABA": "City of Buenos Aires",
+  "GBA": "Greater Buenos Aires",
+  "PAMPEANA": "Pampas",
+  "NEA": "Northeast",
+  "NOA": "Northwest",
+  "CUYO": "Cuyo",
+  "PATAGONIA": "Patagonia"
+ },
+ "fuentes": {
+  "INDEC": "consumer prices and inflation by region",
+  "Ciudad": "average food prices",
+  "IPCVA": "beef cuts in Buenos Aires, Rosario and Córdoba"
+ },
+ "meses": [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December"
+ ],
+ "platos": {
+  "empanadas_carne": {
+   "nombre": "Beef empanadas",
+   "pasos": [
+    {
+     "titulo": "The base",
+     "texto": "Finely chop {cebolla} and {morron}. Cook in {aceite=30} over low heat for {t:10}, until the onion is soft and clear."
+    },
+    {
+     "titulo": "The beef",
+     "texto": "Add {carne_picada}, break it up and cook until no longer pink. Turn off the heat and stir in {pimenton}, {comino} and salt, so the paprika doesn't burn."
+    },
+    {
+     "titulo": "Cool down",
+     "texto": "Chill the filling in the fridge for {t:20}. Cold filling is easier to wrap and won't tear the dough. Meanwhile, boil {huevo} for 10 minutes."
+    },
+    {
+     "titulo": "Wrap",
+     "texto": "Chop the boiled eggs and {aceitunas} and mix into the filling. Divide between {tapas_empanada}, wet the edges and crimp shut."
+    },
+    {
+     "titulo": "Cook",
+     "texto": {
+      "horno": "Lightly oil a tray. Bake at 220 °C for {t:20}, until golden.",
+      "freidora": "Brush with {aceite=5}. Cook in batches, without overlapping, at 180 °C for {t:12}. Turn halfway through.",
+      "sarten": "Heat {aceite=500} in a small pot. Fry two or three at a time, 2 minutes per side, and drain on paper."
+     }
+    }
+   ]
+  },
+  "pizza": {
+   "nombre": "Homemade mozzarella pizza",
+   "pasos": [
+    {
+     "titulo": "The dough",
+     "texto": "Dissolve {levadura} in {agua=300}, warm. Mix with {harina}, {sal=2} and {aceite=20}. Knead for {t:10}, until smooth."
+    },
+    {
+     "titulo": "Let it rise",
+     "texto": "Cover the dough and leave it somewhere warm for {t:60}, until doubled in size."
+    },
+    {
+     "titulo": "The sauce",
+     "texto": {
+      "horno": "Mix {tomate_triturado} with {aceite=10}, salt and {oregano}. No need to cook it: it cooks in the oven.",
+      "sarten": "Cook {tomate_triturado} with {aceite=10}, salt and {oregano} for {t:10}."
+     }
+    },
+    {
+     "titulo": "Cook",
+     "texto": {
+      "horno": "Stretch the dough on an oiled tray and spread the sauce over it. Bake at 240 °C for {t:10}.",
+      "sarten": "Stretch thin discs the size of your pan. Cook covered over low heat for {t:5}, flip and add the sauce."
+     }
+    },
+    {
+     "titulo": "The cheese",
+     "texto": {
+      "horno": "Scatter {muzzarella} on top and bake for {t:6} more, until melted.",
+      "sarten": "Scatter {muzzarella} on top, cover and cook over low heat for {t:5}, until melted."
+     }
+    }
+   ],
+   "nota": "Includes rising time."
+  },
+  "noquis": {
+   "nombre": "Potato gnocchi with tomato sauce",
+   "pasos": [
+    {
+     "titulo": "The potatoes",
+     "texto": "Boil {papa}, skin on, for about {t:30}, until easily pierced. Peel and mash while hot, with no lumps."
+    },
+    {
+     "titulo": "The dough",
+     "texto": "Once the mash is warm, add {huevo}, salt and {harina} bit by bit. Bring together without overworking: that keeps them light."
+    },
+    {
+     "titulo": "The sauce",
+     "texto": "Chop {cebolla} and brown in {aceite}. Add {tomate_triturado} and salt, and cook over low heat for {t:20}."
+    },
+    {
+     "titulo": "Shape",
+     "texto": "Roll into finger-thick ropes and cut into 2 cm pieces. Mark with a fork if you like."
+    },
+    {
+     "titulo": "Boil",
+     "texto": "Bring salted water to a boil. Cook in batches and lift them out when they float. Serve with the sauce and {queso_rallado}."
+    }
+   ]
+  },
+  "guiso_lentejas": {
+   "nombre": "Lentil stew",
+   "pasos": [
+    {
+     "titulo": "Get ready",
+     "texto": "Rinse {lentejas} and leave them in water while you chop the rest."
+    },
+    {
+     "titulo": "Brown",
+     "texto": "In {aceite}, brown {panceta} and {chorizo_colorado}, sliced, for {t:5}. Add {cebolla}, {morron} and {zanahoria}, chopped, and cook for {t:10} more."
+    },
+    {
+     "titulo": "Into the pot",
+     "texto": "Add {tomate_triturado}, {pimenton} and the drained lentils. Cover with {agua=1200} and simmer for {t:25}."
+    },
+    {
+     "titulo": "The potatoes",
+     "texto": "Add {papa}, cubed, and cook for {t:20}, until everything is tender. Check the salt only now: the chorizo already adds some."
+    }
+   ]
+  },
+  "matambre_horno": {
+   "nombre": "Roast matambre with potatoes",
+   "pasos": [
+    {
+     "titulo": "Season",
+     "texto": "Trim the excess fat from {matambre}. Season with salt, {ajo}, chopped, {oregano} and the juice of {limon}. Leave for {t:15}."
+    },
+    {
+     "titulo": "First hour",
+     "texto": "Place in a tray, fat side up, with {agua=250}. Cover with foil and roast at 180 °C for {t:60}."
+    },
+    {
+     "titulo": "The potatoes",
+     "texto": "Thinly slice {papa} and toss with {aceite} and salt. Arrange around the meat."
+    },
+    {
+     "titulo": "Brown",
+     "texto": "Remove the foil and roast at 200 °C for {t:40}, until the meat is tender and the potatoes are golden."
+    }
+   ]
+  },
+  "locro": {
+   "nombre": "Locro (corn and pumpkin stew)",
+   "pasos": [
+    {
+     "titulo": "The night before",
+     "texto": "Soak {maiz_blanco} and {porotos_alubia} separately in plenty of water."
+    },
+    {
+     "titulo": "Corn and beans",
+     "texto": "Drain and place in a pot with {agua=3000}, fresh. Simmer for {t:90}, skimming the foam."
+    },
+    {
+     "titulo": "The meats",
+     "texto": "Add {guiso_corte}, cubed, and {panceta}. Cook for {t:60}, adding hot water if needed."
+    },
+    {
+     "titulo": "The pumpkin",
+     "texto": "Add {zapallo}, cubed, and {chorizo_colorado}, sliced. Cook for {t:45}, stirring, until the pumpkin breaks down and thickens the stew."
+    },
+    {
+     "titulo": "The sauce",
+     "texto": "Cook {verdeo}, chopped, in {aceite}, turn off the heat and add {pimenton}. Spoon it on top."
+    }
+   ],
+   "nota": "Soak the corn and beans the night before."
+  },
+  "faina": {
+   "nombre": "Fainá (chickpea flatbread)",
+   "pasos": [
+    {
+     "titulo": "The batter",
+     "texto": "Whisk {harina_garbanzo} with {agua=750}, {sal=1} and {aceite=30} until smooth. Rest for {t:20}."
+    },
+    {
+     "titulo": "Cook",
+     "texto": {
+      "horno": "Heat a tray with {aceite=30} in the oven at 230 °C. Pour in the batter, half a centimetre deep, and bake for {t:20}.",
+      "sarten": "Heat a pan with {aceite=30}. Pour in the batter, half a centimetre deep. Cook covered over medium heat for {t:8}, flip and brown for {t:4} more. Make two batches if needed."
+     }
+    },
+    {
+     "titulo": "To finish",
+     "texto": "Cut into slices and top with {pimienta}. Eat it hot."
+    }
+   ]
+  },
+  "milanesa_pure": {
+   "nombre": "Milanesa with mashed potatoes",
+   "pasos": [
+    {
+     "titulo": "Bread the meat",
+     "texto": "Beat {huevo} with {ajo}, chopped, and salt. Dip {milanesa_corte} in the egg and then in {pan_rallado}, pressing well."
+    },
+    {
+     "titulo": "The potatoes",
+     "texto": "Boil {papa}, cubed, in salted water for {t:20}, until tender."
+    },
+    {
+     "titulo": "The mash",
+     "texto": "Drain and mash with {manteca} and {leche}, warm. Adjust the salt."
+    },
+    {
+     "titulo": "Cook",
+     "texto": {
+      "horno": "Brush a tray and the milanesas with {aceite}. Bake at 200 °C for {t:20}, turning halfway.",
+      "freidora": "Brush with {aceite}. Cook at 200 °C for {t:10}, without overlapping, turning halfway.",
+      "sarten": "Heat {aceite} in a pan. Fry for 3 minutes per side and drain on paper."
+     }
+    }
+   ]
+  },
+  "bulgogi": {
+   "nombre": "Bulgogi with rice",
+   "pasos": [
+    {
+     "titulo": "Slice",
+     "texto": "Cut {bife} into very thin slices. It is much easier after 30 minutes in the freezer."
+    },
+    {
+     "titulo": "Marinate",
+     "texto": "Mix {soja}, {azucar}, {aceite_sesamo} and {ajo}, chopped. Add the beef and {cebolla}, sliced. Leave in the fridge for {t:30}."
+    },
+    {
+     "titulo": "The rice",
+     "texto": "Rinse {arroz} and cook covered, over low heat, in {agua=600} with salt for {t:18}."
+    },
+    {
+     "titulo": "High heat",
+     "texto": "Get a pan very hot and stir-fry the beef in batches, 3 minutes each. If you crowd it, it steams instead of browning."
+    },
+    {
+     "titulo": "Serve",
+     "texto": "Pile the beef on the rice and finish with {verdeo}, chopped."
+    }
+   ],
+   "nota": "Marinate for at least 30 minutes."
+  },
+  "bibimbap": {
+   "nombre": "Bibimbap",
+   "pasos": [
+    {
+     "titulo": "The rice",
+     "texto": "Rinse {arroz} and cook covered, over low heat, in {agua=640} for {t:18}."
+    },
+    {
+     "titulo": "The spinach",
+     "texto": "Dip {espinaca} in boiling water for one minute, drain well and dress with {aceite_sesamo=5}."
+    },
+    {
+     "titulo": "The vegetables",
+     "texto": "Cut {zanahoria} and {zapallito} into thin strips. Stir-fry each one separately with a few drops of the sesame oil, 3 minutes."
+    },
+    {
+     "titulo": "The beef",
+     "texto": "Cook {carne_picada} with {soja} until browned and dry, about {t:8}."
+    },
+    {
+     "titulo": "Build the bowl",
+     "texto": "Fry {huevo} in {aceite_sesamo=10}. In each bowl: rice at the bottom, each topping in its own corner and the egg on top. Add {gochujang} to taste and mix everything before eating."
+    }
+   ]
+  },
+  "pollo_frito_coreano": {
+   "nombre": "Korean fried chicken",
+   "pasos": [
+    {
+     "titulo": "Coat",
+     "texto": "Dry {pollo_pata}, in pieces, very well and season with salt. Coat in {fecula} and shake off the excess."
+    },
+    {
+     "titulo": "First cook",
+     "texto": {
+      "sarten": "Heat {aceite} in a pot. Fry in batches over medium heat for {t:10} and rest for 5 minutes.",
+      "freidora": "Toss the chicken in {aceite}. Cook at 180 °C for {t:18}, without overlapping, turning halfway.",
+      "horno": "Toss the chicken in {aceite} and place on a tray. Bake at 200 °C for {t:30}, turning halfway."
+     }
+    },
+    {
+     "titulo": "The sauce",
+     "texto": "Heat {gochujang}, {soja}, {miel}, {ketchup} and {ajo}, chopped, for {t:2}, until glossy."
+    },
+    {
+     "titulo": "Make it crisp",
+     "texto": {
+      "sarten": "Fry again in very hot oil for {t:3}. Cut the biggest piece: there should be no pink left.",
+      "freidora": "Turn up to 200 °C and cook for {t:6} more. Cut the biggest piece: there should be no pink left.",
+      "horno": "Turn up to 230 °C and bake for {t:10} more. Cut the biggest piece: there should be no pink left."
+     }
+    },
+    {
+     "titulo": "Glaze",
+     "texto": "Toss the chicken in the sauce and serve right away."
+    }
+   ]
+  },
+  "arroz_kimchi": {
+   "nombre": "Kimchi fried rice",
+   "pasos": [
+    {
+     "titulo": "Before you start",
+     "texto": "Cook {arroz} ahead and cool it in the fridge. Day-old rice is best. Always keep it refrigerated."
+    },
+    {
+     "titulo": "The base",
+     "texto": "Brown {panceta}, in strips. Add {kimchi}, chopped, and cook for {t:4}."
+    },
+    {
+     "titulo": "The rice",
+     "texto": "Add the cold rice and a little kimchi juice. Stir-fry over high heat for {t:5}, until it browns."
+    },
+    {
+     "titulo": "To finish",
+     "texto": "Season with {soja} and {aceite_sesamo}. Fry {huevo} and serve on top with {verdeo}, chopped."
+    }
+   ]
+  },
+  "tonkatsu": {
+   "nombre": "Tonkatsu with rice and cabbage",
+   "pasos": [
+    {
+     "titulo": "Rice and cabbage",
+     "texto": "Cook {arroz} covered, over low heat, in {agua=600} for {t:18}. Finely shred {repollo} and leave it in cold water."
+    },
+    {
+     "titulo": "Bread the pork",
+     "texto": "Flatten {cerdo_corte} a little and season with salt. Coat in {harina}, then {huevo}, beaten, and finally {pan_rallado}."
+    },
+    {
+     "titulo": "Cook",
+     "texto": {
+      "sarten": "Heat {aceite} and fry over medium heat for 4 minutes per side, until cooked through.",
+      "freidora": "Brush with {aceite}. Cook at 190 °C for {t:14}, turning halfway. Check the centre is cooked through.",
+      "horno": "Brush with {aceite}. Bake at 210 °C for {t:22}, turning halfway. Check the centre is cooked through."
+     }
+    },
+    {
+     "titulo": "The sauce",
+     "texto": "Mix {ketchup} with {salsa_inglesa}."
+    },
+    {
+     "titulo": "Serve",
+     "texto": "Slice the pork. Serve with the rice, the drained cabbage and the sauce."
+    }
+   ]
+  },
+  "oyakodon": {
+   "nombre": "Oyakodon (chicken and egg on rice)",
+   "pasos": [
+    {
+     "titulo": "The rice",
+     "texto": "Cook {arroz} covered, over low heat, in {agua=640} for {t:18}."
+    },
+    {
+     "titulo": "The broth",
+     "texto": "Dissolve {caldo} in {agua=300}, hot, in a pan. Add {soja}, {azucar} and {cebolla}, sliced. Cook for {t:5}."
+    },
+    {
+     "titulo": "The chicken",
+     "texto": "Add {pollo_pata}, boneless, in small pieces. Cook for {t:8}, until no longer pink."
+    },
+    {
+     "titulo": "The egg",
+     "texto": "Lightly beat {huevo} and pour in a circle. Cover and cook for {t:3}, until set."
+    },
+    {
+     "titulo": "Serve",
+     "texto": "Spoon everything, with its juices, over the rice."
+    }
+   ]
+  },
+  "curry_japones": {
+   "nombre": "Japanese-style curry",
+   "pasos": [
+    {
+     "titulo": "Brown",
+     "texto": "Brown {guiso_corte}, cubed, in {manteca=15}. Add {cebolla}, sliced, and cook for {t:8}."
+    },
+    {
+     "titulo": "Into the pot",
+     "texto": "Add {agua=900} and {caldo}. Simmer for {t:25}."
+    },
+    {
+     "titulo": "The vegetables",
+     "texto": "Add {papa} and {zanahoria}, in chunks, and cook for {t:20}. Meanwhile, cook {arroz} in {agua=640}."
+    },
+    {
+     "titulo": "Thicken",
+     "texto": "In a pan, toast {harina} with {manteca=25} and {curry}, stirring for {t:3}. Add this paste to the pot and stir until thick."
+    },
+    {
+     "titulo": "Serve",
+     "texto": "Half a plate of rice, half a plate of curry."
+    }
+   ],
+   "nota": "Made with regular curry powder: Japanese curry blocks are hard to find in Argentine supermarkets."
+  },
+  "ceviche_clasico": {
+   "nombre": "Classic ceviche",
+   "pasos": [
+    {
+     "titulo": "Choose the fish",
+     "texto": "Use {pescado_blanco} that has been frozen at -20 °C for 5 days, and thaw it in the fridge. Lemon does not kill parasites."
+    },
+    {
+     "titulo": "The sides",
+     "texto": "Boil {batata} for {t:25} and {choclo} for {t:10}. Let them cool."
+    },
+    {
+     "titulo": "Cut",
+     "texto": "Cut the fish into 2 cm cubes. Slice {cebolla_morada} very thinly and rinse in cold water."
+    },
+    {
+     "titulo": "The lemon",
+     "texto": "Mix the fish with salt, {aji_picante}, chopped, and the juice of {limon}. Leave in the fridge for {t:10}."
+    },
+    {
+     "titulo": "Serve",
+     "texto": "Add the onion and {cilantro}, chopped. Serve right away with the sweet potato and corn."
+    }
+   ],
+   "nota": "Raw fish must first be frozen at -20 °C for 5 days: lemon does not kill parasites."
+  },
+  "ceviche_mixto": {
+   "nombre": "Mixed ceviche",
+   "pasos": [
+    {
+     "titulo": "Choose the fish",
+     "texto": "Use {pescado_blanco} that has been frozen at -20 °C for 5 days, and thaw it in the fridge. Lemon does not kill parasites."
+    },
+    {
+     "titulo": "The seafood",
+     "texto": "In boiling salted water, cook {langostinos}, peeled, for {t:2} and {calamar}, in rings, for {t:1}. Move to iced water."
+    },
+    {
+     "titulo": "The sweet potato",
+     "texto": "Boil {batata} for {t:25} and slice."
+    },
+    {
+     "titulo": "The lemon",
+     "texto": "Cube the fish and mix with salt, {aji_picante}, chopped, and the juice of {limon}. Leave in the fridge for {t:10}."
+    },
+    {
+     "titulo": "Serve",
+     "texto": "Add the seafood, {cebolla_morada}, thinly sliced, and {cilantro}. Serve right away with the sweet potato."
+    }
+   ],
+   "nota": "Raw fish must first be frozen at -20 °C for 5 days: lemon does not kill parasites. Prawns and squid are cooked."
+  },
+  "ceviche_langostinos": {
+   "nombre": "Prawn ceviche",
+   "pasos": [
+    {
+     "titulo": "The prawns",
+     "texto": "Cook them first: {langostinos}, peeled, for {t:2} in boiling salted water, until pink. Move to iced water."
+    },
+    {
+     "titulo": "The sauce",
+     "texto": "Mix the juice of {limon} and {naranja} with {ketchup} and salt."
+    },
+    {
+     "titulo": "The vegetables",
+     "texto": "Chop {tomate}, seeds removed, and thinly slice {cebolla_morada}."
+    },
+    {
+     "titulo": "Combine",
+     "texto": "Mix everything and leave in the fridge for {t:10}. Add {cilantro} when serving."
+    }
+   ],
+   "nota": "The prawns are cooked."
+  },
+  "pabellon": {
+   "nombre": "Pabellón criollo",
+   "pasos": [
+    {
+     "titulo": "The night before",
+     "texto": "Soak {porotos_negros} in plenty of water."
+    },
+    {
+     "titulo": "Two pots",
+     "texto": "In one pot, boil {falda} in salted water for {t:90}, until it falls apart. In another, boil the drained beans in {agua=1500}, fresh, for the same time."
+    },
+    {
+     "titulo": "The base",
+     "texto": "Chop {cebolla}, {morron} and {ajo}, and cook in {aceite=30} for {t:10}. Add half to the beans."
+    },
+    {
+     "titulo": "Shred",
+     "texto": "Shred the beef and add it to the rest of the base with {tomate_triturado}, {comino} and a ladle of its broth. Cook for {t:20}. Meanwhile, cook {arroz} in {agua=600}."
+    },
+    {
+     "titulo": "The plantain",
+     "texto": {
+      "sarten": "Slice {platano}, very ripe. Fry in {aceite=120}, 2 minutes per side.",
+      "freidora": "Slice {platano}, very ripe, and brush with {aceite=10}. Cook at 190 °C for {t:10}, turning halfway.",
+      "horno": "Slice {platano}, very ripe, and brush with {aceite=15}. Bake at 200 °C for {t:20}, turning halfway."
+     }
+    },
+    {
+     "titulo": "Serve",
+     "texto": "Each thing in its own place: beans, rice, beef and plantain."
+    }
+   ],
+   "nota": "Soak the beans the night before."
+  },
+  "arepas_reina": {
+   "nombre": "Arepas with reina pepiada",
+   "pasos": [
+    {
+     "titulo": "The chicken",
+     "texto": "Boil {pollo_pechuga} in salted water for {t:25}, until no longer pink. Let it cool and shred it."
+    },
+    {
+     "titulo": "The dough",
+     "texto": "Mix {harina_arepas} with {agua=500}, warm, and {sal=1}. Rest for {t:5}: it should be soft, with no cracks."
+    },
+    {
+     "titulo": "The arepas",
+     "texto": {
+      "horno": "Shape {n=8} discs, 1.5 cm thick. Brown on a griddle for 4 minutes per side and finish in the oven at 200 °C for {t:10}.",
+      "freidora": "Shape {n=8} discs, 1.5 cm thick. Cook at 190 °C for {t:15}, turning halfway.",
+      "sarten": "Shape {n=8} discs, 1.5 cm thick. Cook on a griddle over medium-low heat, about 8 minutes per side, until they sound hollow when tapped."
+     }
+    },
+    {
+     "titulo": "The filling",
+     "texto": "Mash {palta} with the juice of {limon}. Mix with {mayonesa}, {cebolla}, chopped, {cilantro} and the chicken."
+    },
+    {
+     "titulo": "Fill",
+     "texto": "Split the hot arepas with a knife and fill them."
+    }
+   ]
+  }
+ },
+ "cocinas": {
+  "Argentina": "Argentina",
+  "Corea": "South Korea",
+  "Japón": "Japan",
+  "Ceviche": "Ceviche",
+  "Venezuela": "Venezuela"
+ },
+ "voz": {
+  "sectores": [
+   {
+    "nombre": "Ordering food (delivery)",
+    "desde": "September 2026",
+    "hasta": "December 2026",
+    "apps": "Rappi and PedidosYa",
+    "temas": [
+     "Delivery and delays",
+     "Money, charges and coupons",
+     "Support when something goes wrong",
+     "Wrong or incomplete order",
+     "The app fails",
+     "High prices"
+    ],
+    "lectura": "The three most common complaints are delivery, money and support. A single comment often mentions more than one."
+   },
+   {
+    "nombre": "Buying on a supermarket app",
+    "desde": "December 2019",
+    "hasta": "December 2026",
+    "apps": "Día, Carrefour, La Anónima, Jumbo, Disco, Coto and ChangoMás",
+    "temas": [
+     "The app fails or won't let you in",
+     "Discounts and charges",
+     "A missing feature",
+     "Support when something goes wrong",
+     "Little choice or out of stock",
+     "High prices"
+    ],
+    "lectura": "Almost all the anger is about the app: it won't open, doesn't recognise the account or closes at checkout. It is not about the stores."
+   }
+  ],
+  "ficha": [
+   "Public reviews from Apple's App Store in Argentina: only iPhone users who chose to post.",
+   "770 reviews of one to three stars were classified, picked at random among those with six words or more. Happy customers are not included.",
+   "More than half of the supermarket reviews are about Día, and some are several years old.",
+   "Topics were assigned by an artificial intelligence (Claude) reading each review. Human review is still pending.",
+   "These are percentages of complaints, not of customers. They can't be used to compare companies."
+  ]
+ }
+}

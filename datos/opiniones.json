@@ -1,0 +1,401 @@
+{
+ "actualizado": "2026-12-31",
+ "sitios": {
+  "joc": {
+   "nombre": "Just One Cookbook",
+   "url": "https://www.justonecookbook.com",
+   "idioma": "en",
+   "permiso": true
+  },
+  "bapsang": {
+   "nombre": "Korean Bapsang",
+   "url": "https://www.koreanbapsang.com",
+   "idioma": "en",
+   "permiso": true
+  },
+  "enri": {
+   "nombre": "Enri Lemoine",
+   "url": "https://enrilemoine.com",
+   "idioma": "es",
+   "permiso": true
+  }
+ },
+ "platos": {
+  "bulgogi": {
+   "sitio": "bapsang",
+   "post": 179,
+   "ruta": "/bulgogi-korean-bbq-beef/",
+   "estrellas": 4.67,
+   "votos": 191,
+   "leidos": 73,
+   "temas": {
+    "bien": 52,
+    "duda": 20
+   },
+   "hablan": [
+    [
+     "carne",
+     "beef",
+     12,
+     1
+    ],
+    [
+     "arroz",
+     "rice",
+     7,
+     1
+    ],
+    [
+     "pera",
+     "pear",
+     5,
+     0
+    ],
+    [
+     "kimchi",
+     "kimchi",
+     5,
+     0
+    ],
+    [
+     "sésamo",
+     "sesame",
+     4,
+     1
+    ],
+    [
+     "cebolla",
+     "onion",
+     4,
+     1
+    ]
+   ]
+  },
+  "bibimbap": {
+   "sitio": "bapsang",
+   "post": 189,
+   "ruta": "/bibimbap/",
+   "estrellas": 4.78,
+   "votos": 104,
+   "leidos": 123,
+   "temas": {
+    "bien": 98,
+    "duda": 21
+   },
+   "hablan": [
+    [
+     "arroz",
+     "rice",
+     15,
+     1
+    ],
+    [
+     "gochujang",
+     "gochujang",
+     12,
+     1
+    ],
+    [
+     "carne",
+     "beef",
+     8,
+     1
+    ],
+    [
+     "huevo",
+     "egg",
+     7,
+     1
+    ],
+    [
+     "kimchi",
+     "kimchi",
+     6,
+     0
+    ],
+    [
+     "sésamo",
+     "sesame",
+     5,
+     1
+    ]
+   ]
+  },
+  "arroz_kimchi": {
+   "sitio": "bapsang",
+   "post": 158,
+   "ruta": "/kimchi-fried-rice-kimchi-bokkeum-bap/",
+   "estrellas": 4.75,
+   "votos": 76,
+   "leidos": 51,
+   "temas": {
+    "bien": 44,
+    "duda": 6
+   },
+   "hablan": [
+    [
+     "kimchi",
+     "kimchi",
+     23,
+     1
+    ],
+    [
+     "arroz",
+     "rice",
+     20,
+     1
+    ],
+    [
+     "panceta",
+     "bacon",
+     8,
+     1
+    ],
+    [
+     "gochujang",
+     "gochujang",
+     6,
+     0
+    ],
+    [
+     "huevo",
+     "egg",
+     5,
+     1
+    ],
+    [
+     "freezer",
+     "freezer",
+     1,
+     -1
+    ]
+   ]
+  },
+  "pollo_frito_coreano": {
+   "sitio": "bapsang",
+   "post": 2522,
+   "ruta": "/yangnyeom-chicken-korean-fried-chicken/",
+   "estrellas": 4.78,
+   "votos": 113,
+   "leidos": 63,
+   "temas": {
+    "bien": 50,
+    "duda": 19
+   },
+   "hablan": [
+    [
+     "pollo",
+     "chicken",
+     30,
+     1
+    ],
+    [
+     "salsa de soja",
+     "soy sauce",
+     2,
+     1
+    ],
+    [
+     "ajo",
+     "garlic",
+     2,
+     1
+    ],
+    [
+     "freidora de aire",
+     "air fryer",
+     2,
+     -1
+    ],
+    [
+     "harina",
+     "flour",
+     2,
+     1
+    ],
+    [
+     "freezer",
+     "freezer",
+     1,
+     -1
+    ]
+   ]
+  },
+  "tonkatsu": {
+   "sitio": "joc",
+   "post": 9316,
+   "ruta": "/tonkatsu/",
+   "estrellas": 4.68,
+   "votos": 314,
+   "leidos": 87,
+   "temas": {
+    "bien": 73,
+    "duda": 27
+   },
+   "hablan": [
+    [
+     "cerdo",
+     "pork",
+     21,
+     1
+    ],
+    [
+     "pan rallado",
+     "breadcrumbs",
+     18,
+     1
+    ],
+    [
+     "aceite",
+     "oil",
+     15,
+     1
+    ],
+    [
+     "huevo",
+     "egg",
+     8,
+     1
+    ],
+    [
+     "freidora de aire",
+     "air fryer",
+     8,
+     -1
+    ],
+    [
+     "pollo",
+     "chicken",
+     4,
+     0
+    ]
+   ]
+  },
+  "oyakodon": {
+   "sitio": "joc",
+   "post": 1413,
+   "ruta": "/oyakodon/",
+   "estrellas": 4.72,
+   "votos": 660,
+   "leidos": 218,
+   "temas": {
+    "bien": 161,
+    "duda": 55
+   },
+   "hablan": [
+    [
+     "pollo",
+     "chicken",
+     43,
+     1
+    ],
+    [
+     "huevo",
+     "egg",
+     36,
+     1
+    ],
+    [
+     "dashi",
+     "dashi",
+     29,
+     1
+    ],
+    [
+     "cebolla",
+     "onion",
+     19,
+     1
+    ],
+    [
+     "sake",
+     "sake",
+     14,
+     0
+    ],
+    [
+     "mirin",
+     "mirin",
+     12,
+     0
+    ]
+   ]
+  },
+  "curry_japones": {
+   "sitio": "joc",
+   "post": 25530,
+   "ruta": "/simple-chicken-curry/",
+   "estrellas": 4.62,
+   "votos": 1657,
+   "leidos": 391,
+   "temas": {
+    "bien": 321,
+    "duda": 79
+   },
+   "hablan": [
+    [
+     "pollo",
+     "chicken",
+     66,
+     0
+    ],
+    [
+     "manzana",
+     "apple",
+     38,
+     0
+    ],
+    [
+     "miel",
+     "honey",
+     30,
+     0
+    ],
+    [
+     "arroz",
+     "rice",
+     27,
+     1
+    ],
+    [
+     "papa",
+     "potato",
+     18,
+     1
+    ],
+    [
+     "carne",
+     "beef",
+     16,
+     1
+    ]
+   ]
+  },
+  "arepas_reina": {
+   "sitio": "enri",
+   "post": 7440,
+   "ruta": "/2016/11/10/arepa-reina-pepiada-pollo-aguacate/",
+   "estrellas": 5.0,
+   "votos": 26,
+   "leidos": 24,
+   "temas": {
+    "bien": 16,
+    "duda": 0
+   },
+   "hablan": [
+    [
+     "palta",
+     "avocado",
+     7,
+     1
+    ],
+    [
+     "mayonesa",
+     "mayonnaise",
+     5,
+     1
+    ]
+   ]
+  }
+ }
+}

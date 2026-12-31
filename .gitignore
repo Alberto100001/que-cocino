@@ -1,3 +1,6 @@
 __pycache__/
 *.zip
 .env
+web/muestra.js
+datos/espera.json
+datos/referentes-espera.json
