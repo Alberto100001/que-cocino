@@ -7,3 +7,5 @@ Lo escribe el robot en cada corrida.
 | 2026-12-31 | — | — | — | — | 2026-12-31: sin conexión: timed out; 2026-12-30: sin conexión: timed out |
 
 **Días con datos frescos:** 0 (meta: 4 de 7). **Platos completos, día típico:** 0 (meta: 14 de 20).
+
+**Intentos de lectura:** 2. Con datos: 0. Sin respuesta del servidor: 2. Rechazados: 0. Otros problemas: 0.
