@@ -1,0 +1,34 @@
+# Robot de la semana de prueba: baja los precios oficiales y anota si alcanzan
+# para armar los 20 platos. Guarda sólo el resumen, no la base entera.
+name: Prueba de precios
+on:
+  schedule:
+    - cron: "17 23 * * *" # 20:17 en Argentina; el archivo del día sale a la tarde
+  workflow_dispatch:
+concurrency:
+  group: prueba
+permissions:
+  contents: write # guardar el resumen del día
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -v
+      - name: Correr
+        id: correr
+        run: python -m robot.prueba
+      # También si falló: que el servidor no responda es un resultado de la prueba.
+      - name: Guardar el resumen
+        if: always() && steps.correr.outcome != 'skipped'
+        run: |
+          cat RESULTADOS.md >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultados RESULTADOS.md
+          git diff --staged --quiet || git commit -m "Prueba del $(date -u +%Y-%m-%d)"
+          git push

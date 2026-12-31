@@ -1,0 +1,364 @@
+[
+ {
+  "id": "empanadas_carne",
+  "nombre": "Empanadas de carne",
+  "cocina": "Argentina",
+  "porciones": 4,
+  "minutos": 75,
+  "dificultad": 2,
+  "ingredientes": {
+   "tapas_empanada": 12,
+   "carne_picada": 500,
+   "cebolla": 400,
+   "morron": 150,
+   "huevo": 2,
+   "aceitunas": 60,
+   "pimenton": 5,
+   "comino": 3,
+   "aceite": 30
+  }
+ },
+ {
+  "id": "pizza",
+  "nombre": "Pizza de muzzarella con masa casera",
+  "cocina": "Argentina",
+  "porciones": 4,
+  "minutos": 120,
+  "dificultad": 2,
+  "ingredientes": {
+   "harina": 500,
+   "levadura": 25,
+   "tomate_triturado": 300,
+   "muzzarella": 400,
+   "oregano": 2,
+   "aceite": 30
+  },
+  "nota": "Incluye el tiempo de levado."
+ },
+ {
+  "id": "noquis",
+  "nombre": "Ñoquis de papa con salsa de tomate",
+  "cocina": "Argentina",
+  "porciones": 4,
+  "minutos": 90,
+  "dificultad": 3,
+  "ingredientes": {
+   "papa": 1000,
+   "harina": 300,
+   "huevo": 1,
+   "tomate_triturado": 500,
+   "cebolla": 150,
+   "queso_rallado": 60,
+   "aceite": 20
+  }
+ },
+ {
+  "id": "guiso_lentejas",
+  "nombre": "Guiso de lentejas",
+  "cocina": "Argentina",
+  "porciones": 4,
+  "minutos": 75,
+  "dificultad": 1,
+  "ingredientes": {
+   "lentejas": 400,
+   "chorizo_colorado": 150,
+   "panceta": 100,
+   "cebolla": 150,
+   "zanahoria": 150,
+   "papa": 300,
+   "morron": 100,
+   "tomate_triturado": 400,
+   "pimenton": 5,
+   "aceite": 20
+  }
+ },
+ {
+  "id": "matambre_horno",
+  "nombre": "Matambre al horno con papas",
+  "cocina": "Argentina",
+  "porciones": 4,
+  "minutos": 120,
+  "dificultad": 2,
+  "ingredientes": {
+   "matambre": 1200,
+   "papa": 1000,
+   "limon": 100,
+   "ajo": 15,
+   "oregano": 3,
+   "aceite": 40
+  }
+ },
+ {
+  "id": "locro",
+  "nombre": "Locro",
+  "cocina": "Argentina",
+  "porciones": 4,
+  "minutos": 210,
+  "dificultad": 3,
+  "ingredientes": {
+   "maiz_blanco": 400,
+   "porotos_alubia": 200,
+   "zapallo": 1000,
+   "guiso_corte": 500,
+   "panceta": 150,
+   "chorizo_colorado": 200,
+   "verdeo": 100,
+   "pimenton": 8,
+   "aceite": 30
+  },
+  "nota": "El maíz y los porotos se remojan desde la noche anterior."
+ },
+ {
+  "id": "faina",
+  "nombre": "Fainá",
+  "cocina": "Argentina",
+  "porciones": 4,
+  "minutos": 45,
+  "dificultad": 1,
+  "ingredientes": {
+   "harina_garbanzo": 250,
+   "aceite": 60,
+   "pimienta": 2
+  }
+ },
+ {
+  "id": "milanesa_pure",
+  "nombre": "Milanesa con puré",
+  "cocina": "Argentina",
+  "porciones": 4,
+  "minutos": 50,
+  "dificultad": 2,
+  "ingredientes": {
+   "milanesa_corte": 600,
+   "pan_rallado": 200,
+   "huevo": 2,
+   "papa": 1000,
+   "leche": 150,
+   "manteca": 40,
+   "ajo": 10,
+   "aceite": 200
+  }
+ },
+ {
+  "id": "bulgogi",
+  "nombre": "Bulgogi con arroz",
+  "cocina": "Corea",
+  "porciones": 4,
+  "minutos": 45,
+  "dificultad": 2,
+  "ingredientes": {
+   "bife": 600,
+   "soja": 80,
+   "azucar": 25,
+   "aceite_sesamo": 15,
+   "ajo": 15,
+   "cebolla": 150,
+   "verdeo": 50,
+   "arroz": 300
+  },
+  "nota": "Marinar al menos 30 minutos."
+ },
+ {
+  "id": "bibimbap",
+  "nombre": "Bibimbap",
+  "cocina": "Corea",
+  "porciones": 4,
+  "minutos": 60,
+  "dificultad": 3,
+  "ingredientes": {
+   "arroz": 320,
+   "carne_picada": 300,
+   "espinaca": 250,
+   "zanahoria": 150,
+   "zapallito": 200,
+   "huevo": 4,
+   "soja": 45,
+   "aceite_sesamo": 15,
+   "gochujang": 60
+  }
+ },
+ {
+  "id": "pollo_frito_coreano",
+  "nombre": "Pollo frito coreano",
+  "cocina": "Corea",
+  "porciones": 4,
+  "minutos": 60,
+  "dificultad": 3,
+  "ingredientes": {
+   "pollo_pata": 1200,
+   "fecula": 150,
+   "gochujang": 50,
+   "soja": 40,
+   "miel": 40,
+   "ajo": 15,
+   "ketchup": 40,
+   "aceite": 500
+  }
+ },
+ {
+  "id": "arroz_kimchi",
+  "nombre": "Arroz frito con kimchi",
+  "cocina": "Corea",
+  "porciones": 4,
+  "minutos": 25,
+  "dificultad": 1,
+  "ingredientes": {
+   "arroz": 320,
+   "kimchi": 300,
+   "huevo": 4,
+   "panceta": 100,
+   "soja": 20,
+   "aceite_sesamo": 10,
+   "verdeo": 50
+  }
+ },
+ {
+  "id": "tonkatsu",
+  "nombre": "Tonkatsu con arroz y repollo",
+  "cocina": "Japón",
+  "porciones": 4,
+  "minutos": 45,
+  "dificultad": 2,
+  "ingredientes": {
+   "cerdo_corte": 600,
+   "pan_rallado": 150,
+   "huevo": 2,
+   "harina": 60,
+   "repollo": 300,
+   "arroz": 300,
+   "ketchup": 60,
+   "salsa_inglesa": 20,
+   "aceite": 300
+  }
+ },
+ {
+  "id": "oyakodon",
+  "nombre": "Oyakodon (pollo y huevo sobre arroz)",
+  "cocina": "Japón",
+  "porciones": 4,
+  "minutos": 30,
+  "dificultad": 1,
+  "ingredientes": {
+   "pollo_pata": 500,
+   "huevo": 6,
+   "cebolla": 200,
+   "soja": 60,
+   "azucar": 20,
+   "arroz": 320,
+   "caldo": 10
+  }
+ },
+ {
+  "id": "curry_japones",
+  "nombre": "Curry al estilo japonés",
+  "cocina": "Japón",
+  "porciones": 4,
+  "minutos": 60,
+  "dificultad": 1,
+  "ingredientes": {
+   "guiso_corte": 500,
+   "papa": 400,
+   "zanahoria": 200,
+   "cebolla": 300,
+   "curry": 15,
+   "harina": 40,
+   "manteca": 40,
+   "arroz": 320,
+   "caldo": 10
+  },
+  "nota": "Con curry común en polvo: el bloque japonés no se consigue en súper."
+ },
+ {
+  "id": "ceviche_clasico",
+  "nombre": "Ceviche clásico",
+  "cocina": "Ceviche",
+  "porciones": 4,
+  "minutos": 30,
+  "dificultad": 2,
+  "ingredientes": {
+   "pescado_blanco": 700,
+   "limon": 500,
+   "cebolla_morada": 200,
+   "cilantro": 30,
+   "aji_picante": 10,
+   "batata": 400,
+   "choclo": 300
+  },
+  "nota": "El pescado crudo se congela antes a -20 °C durante 5 días: el limón no mata los parásitos."
+ },
+ {
+  "id": "ceviche_mixto",
+  "nombre": "Ceviche mixto",
+  "cocina": "Ceviche",
+  "porciones": 4,
+  "minutos": 45,
+  "dificultad": 3,
+  "ingredientes": {
+   "pescado_blanco": 350,
+   "langostinos": 200,
+   "calamar": 200,
+   "limon": 500,
+   "cebolla_morada": 200,
+   "cilantro": 30,
+   "aji_picante": 10,
+   "batata": 400
+  },
+  "nota": "El pescado crudo se congela antes a -20 °C durante 5 días: el limón no mata los parásitos. Langostinos y calamar, cocidos."
+ },
+ {
+  "id": "ceviche_langostinos",
+  "nombre": "Ceviche de langostinos",
+  "cocina": "Ceviche",
+  "porciones": 4,
+  "minutos": 35,
+  "dificultad": 1,
+  "ingredientes": {
+   "langostinos": 500,
+   "limon": 300,
+   "naranja": 200,
+   "cebolla_morada": 150,
+   "tomate": 300,
+   "cilantro": 20,
+   "ketchup": 40
+  },
+  "nota": "Los langostinos van cocidos."
+ },
+ {
+  "id": "pabellon",
+  "nombre": "Pabellón criollo",
+  "cocina": "Venezuela",
+  "porciones": 4,
+  "minutos": 150,
+  "dificultad": 3,
+  "ingredientes": {
+   "falda": 700,
+   "porotos_negros": 300,
+   "arroz": 300,
+   "platano": 600,
+   "cebolla": 200,
+   "morron": 150,
+   "ajo": 15,
+   "tomate_triturado": 200,
+   "comino": 3,
+   "aceite": 150
+  },
+  "nota": "Los porotos se remojan desde la noche anterior."
+ },
+ {
+  "id": "arepas_reina",
+  "nombre": "Arepas con reina pepiada",
+  "cocina": "Venezuela",
+  "porciones": 4,
+  "minutos": 45,
+  "dificultad": 2,
+  "ingredientes": {
+   "harina_arepas": 400,
+   "pollo_pechuga": 400,
+   "palta": 300,
+   "mayonesa": 80,
+   "limon": 50,
+   "cebolla": 50,
+   "cilantro": 10
+  }
+ }
+]

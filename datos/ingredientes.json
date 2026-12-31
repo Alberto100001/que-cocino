@@ -1,0 +1,451 @@
+{
+ "carne_picada": {
+  "nombre": "Carne picada",
+  "unidad": "g",
+  "incluye": "^(carne )?picada\\b|carne picada",
+  "excluye": "cerdo|pollo|soja|cordero|vegetal|salame|fiambre|copetin|sal[sz]a|pizza|surtid|weiss|queso"
+ },
+ "milanesa_corte": {
+  "nombre": "Nalga, bola de lomo o cuadrada",
+  "unidad": "g",
+  "incluye": "^(corte )?(nalga|bola de lomo|cuadrada|peceto)\\b",
+  "excluye": "cerdo|empanad|rebozad|rellen|cocid|jamon"
+ },
+ "bife": {
+  "nombre": "Bife angosto, cuadril o lomo",
+  "unidad": "g",
+  "incluye": "^(bife (angosto|ancho|de chorizo)|cuadril|colita de cuadril|lomo)\\b",
+  "excluye": "cerdo|embuch|atun|horneado|ahumad|cocid|hamburg|canad|empanad|bola de|sanguch|sandwich|salsa|natural|sodio|lomit"
+ },
+ "guiso_corte": {
+  "nombre": "Roast beef, osobuco o paleta",
+  "unidad": "g",
+  "incluye": "\\b(roast ?beef|rosbif|osobuco|paleta (vacuna|de novill\\w+)|tortuguita)\\b",
+  "excluye": "cerdo|cocid|fiambre|lata|empanad|horno|sabor"
+ },
+ "falda": {
+  "nombre": "Falda, vacío o roast beef para desmechar",
+  "unidad": "g",
+  "incluye": "^(falda|vacio)\\b|\\b(roast ?beef|rosbif)\\b",
+  "excluye": "cerdo|cocid|fiambre|envase"
+ },
+ "matambre": {
+  "nombre": "Matambre",
+  "unidad": "g",
+  "incluye": "\\bmatambre\\b",
+  "excluye": "arrollad|cocid|fiambre|rellen|pollo|pizza|feta"
+ },
+ "cerdo_corte": {
+  "nombre": "Carré, solomillo o bife de cerdo",
+  "unidad": "g",
+  "incluye": "\\b(carre|solomillo|bondiola|bifes?|churrasco|costillitas?|pechito|pulpa|lomo)\\b.*cerdo|\\bcerdo\\b.*(carre|solomillo|bondiola|bife|churrasco|costillita|pulpa)",
+  "excluye": "fiambre|feta|ahumad|cocid|rebozad|empanad|hamburg|sabor|saboriz|fete|rellen|horne|bocatti|pimie"
+ },
+ "pollo_pechuga": {
+  "nombre": "Pechuga o suprema de pollo",
+  "unidad": "g",
+  "incluye": "\\b(pechugas?|supremas?)\\b",
+  "excluye": "empanad|rebozad|apanad|rellen|cocid|pavo|fiambre|feta|soja|nugget|granja del sol|jamon|queso|kiev|maryland|espinaca"
+ },
+ "pollo_pata": {
+  "nombre": "Pata muslo o alitas de pollo",
+  "unidad": "g",
+  "incluye": "\\b(patas? ?(y|-|/)? ?muslos?|pata-?muslo|muslos?|alitas?)\\b",
+  "excluye": "empanad|rebozad|apanad|cocid|pavo|rellen|gato|perro|salsa|crocan|buffalo|picante|sabor"
+ },
+ "pescado_blanco": {
+  "nombre": "Filet de pescado blanco",
+  "unidad": "g",
+  "incluye": "\\b(filet|filete|file|lomo)s?\\b.*\\b(merluza|lenguado|abadejo|corvina|brotola|pollo de mar|mero)\\b|\\b(merluza|lenguado|abadejo|corvina|brotola)\\b.*\\b(filet|filete|file|despinad)|\\bfilet.*salmon blanco\\b",
+  "excluye": "empanad|rebozad|apanad|romana|medallon|lata|proven|marinad|milanes|rellen|croc|hierbas"
+ },
+ "langostinos": {
+  "nombre": "Langostinos o camarones",
+  "unidad": "g",
+  "incluye": "\\b(langostinos?|camaron(es)?)\\b",
+  "excluye": "rebozad|empanad|apanad|sabor|sopa|salsa|snack|surimi|wok|arroz|paella|mix|cazuela|conserva|sorrent|nugget|ajillo|broche|empanad"
+ },
+ "calamar": {
+  "nombre": "Calamar (tubo o anillas)",
+  "unidad": "g",
+  "incluye": "\\b(calamar(es)?|calamaretes?|rabas)\\b",
+  "excluye": "rebozad|empanad|apanad|lata|tinta|snack|aceite|romana|escabeche|ajillo|arroz|proven|conserva|salsa|paella"
+ },
+ "chorizo_colorado": {
+  "nombre": "Chorizo colorado",
+  "unidad": "g",
+  "incluye": "chorizo colorado|chorizo espanol",
+  "excluye": "tortilla|pizza|guiso|lentej"
+ },
+ "panceta": {
+  "nombre": "Panceta",
+  "unidad": "g",
+  "incluye": "\\bpanceta\\b",
+  "excluye": "papas|snack|sabor|salsa|pizza|galletit|queso|salchich|hamburg|tarta|mani|pate|empanad|pan |palitos"
+ },
+ "papa": {
+  "nombre": "Papa",
+  "unidad": "g",
+  "incluye": "^papas? (x|por|blanca|negra|lavada|cepillada|kg|seleccion|granel|fraccionada|en bolsa|bolsa)|^papas?$",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|frit|noisette|pay",
+  "gramos_por_unidad": 180
+ },
+ "batata": {
+  "nombre": "Batata",
+  "unidad": "g",
+  "incluye": "^batatas?\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|frit|noisette",
+  "gramos_por_unidad": 250
+ },
+ "cebolla": {
+  "nombre": "Cebolla",
+  "unidad": "g",
+  "incluye": "^cebollas?\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|verdeo|morada|colorada|frit|crispy|anillos|aros|escamas",
+  "gramos_por_unidad": 150
+ },
+ "cebolla_morada": {
+  "nombre": "Cebolla morada",
+  "unidad": "g",
+  "incluye": "cebollas? (morada|colorada)",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|frit",
+  "gramos_por_unidad": 150
+ },
+ "verdeo": {
+  "nombre": "Cebolla de verdeo",
+  "unidad": "g",
+  "incluye": "(cebolla|cebollita) (de )?verdeo|^verdeo",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|\\bsob(re)?\\b|escamas",
+  "gramos_por_unidad": 120
+ },
+ "morron": {
+  "nombre": "Morrón",
+  "unidad": "g",
+  "incluye": "^(morron(es)?|pimientos?|aji(es)? (morron|rojo|verde|amarillo))\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|asado|picante|molido|al natural|frasco|aceite|\\blat\\b|tirit|morixe|\\bente|extra|dos anclas|sobre|alicante",
+  "gramos_por_unidad": 200
+ },
+ "zanahoria": {
+  "nombre": "Zanahoria",
+  "unidad": "g",
+  "incluye": "^zanahorias?\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|rallada|arvejas|torta|baby|\\blat\\b|rodaja|precocid|ttb|cubos|apio|cocid|vacio",
+  "gramos_por_unidad": 120
+ },
+ "ajo": {
+  "nombre": "Ajo",
+  "unidad": "g",
+  "incluye": "^(cabeza de )?ajos?\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|perejil|molido|provenzal|pasta|granulado|negro|en escamas|picado|sal |tritur|gran|ahumad|e/",
+  "gramos_por_unidad": 40
+ },
+ "zapallo": {
+  "nombre": "Zapallo",
+  "unidad": "g",
+  "incluye": "^(zapallos?|calabazas?|anco)\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|almibar",
+  "gramos_por_unidad": 1500
+ },
+ "zapallito": {
+  "nombre": "Zapallito o zucchini",
+  "unidad": "g",
+  "incluye": "^(zapallitos?|zuc+h?ini)",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|bastones",
+  "gramos_por_unidad": 200
+ },
+ "espinaca": {
+  "nombre": "Espinaca",
+  "unidad": "g",
+  "incluye": "\\bespinacas?\\b",
+  "excluye": "tarta|raviol|canelon|sorrent|fideo|pasta|tallarin|sopa|crema|milanes|medallon|hamburg|bunuel|tapa|panqueque|noqui|bocadit|pollo|soja|tortilla|snack|empanada|croqueta|pure|suprem|semola|mix|lechuga|deshidrat|queso|knorr|ricota",
+  "gramos_por_unidad": 350
+ },
+ "repollo": {
+  "nombre": "Repollo",
+  "unidad": "g",
+  "incluye": "^repoll(o|os)\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|bruselas|chucrut|\\bcc\\b|los montes|juliana|ensalada",
+  "gramos_por_unidad": 1200
+ },
+ "tomate": {
+  "nombre": "Tomate fresco",
+  "unidad": "g",
+  "incluye": "^tomates? (x|por|redondo|perita|larga vida|cherry|kg|platense|seleccion|granel)",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|triturad|extracto|cubet|entero|pelad|perita (al|en)|seco|natural|arcor|inca|marolio|alco|campagnola|molto|bulnez",
+  "gramos_por_unidad": 150
+ },
+ "limon": {
+  "nombre": "Limón",
+  "unidad": "g",
+  "incluye": "^limon(es)?\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|agua|gaseosa|helado|limpia|lavandina|gelatina|lavavaj|detergente|exprim|torta|budin|minerva|licor|caramelo|postre|levite|desinfect",
+  "gramos_por_unidad": 100
+ },
+ "naranja": {
+  "nombre": "Naranja",
+  "unidad": "g",
+  "incluye": "^naranjas?\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|agua|gaseosa|helado|gelatina|torta|budin|licor|caramelo|postre|levite|fanta|desinfect|confit|glacead|tiras|choc|bano",
+  "gramos_por_unidad": 180
+ },
+ "palta": {
+  "nombre": "Palta",
+  "unidad": "g",
+  "incluye": "^paltas?\\b",
+  "excluye": "pure|sopa|snack|congelad|mccain|chips|salsa|caldo|jugo|dulce|mermelada|polvo|deshidrat|conserva|lata|semilla|sabor|escabeche|pickle|vinagre|aderezo|galletit|tostada|shampoo|jabon|crema|perfume|desodor|\\bte |infusion|baston|untable|medallon|rellen|aceite|guacamole",
+  "gramos_por_unidad": 200
+ },
+ "platano": {
+  "nombre": "Plátano",
+  "unidad": "g",
+  "incluye": "\\bplatanos?\\b",
+  "excluye": "chips|snack|frit|sabor|crema|shampoo|harina|tostad|mix",
+  "gramos_por_unidad": 250
+ },
+ "cilantro": {
+  "nombre": "Cilantro",
+  "unidad": "g",
+  "incluye": "\\bcilantro\\b",
+  "excluye": "salsa|aderezo|sabor|snack|seco|semilla|deshidrat|molido|hummus|guacamole|sobre|badia|1854",
+  "gramos_por_unidad": 40
+ },
+ "choclo": {
+  "nombre": "Choclo",
+  "unidad": "g",
+  "incluye": "^choclos?\\b",
+  "excluye": "crema|cremoso|sopa|snack|empanada|tarta|humita|sabor|pochoclo|raviol|semilla",
+  "gramos_por_unidad": 250
+ },
+ "aji_picante": {
+  "nombre": "Ají picante",
+  "unidad": "g",
+  "incluye": "aji(es)? (picante|puta|jalapeno|cayena|vinagre)|\\b(jalapenos?|locoto|rocoto|chile fresco)\\b",
+  "excluye": "salsa|snack|sabor|molido|queso|nacho|polvo|triturado|aderezo|papas|pate|mani|aceituna|aceite|desecad|atun|crocan|rell|herdez|leber|gourmet",
+  "gramos_por_unidad": 15
+ },
+ "harina": {
+  "nombre": "Harina de trigo",
+  "unidad": "g",
+  "incluye": "^harina (de trigo )?.*\\b(0000|000|trigo|comun|leudante)\\b",
+  "excluye": "integral|garbanzo|maiz|arroz|centeno|avena|soja|premezcla|sin tacc|almendra|con levadura|pizza|torta"
+ },
+ "harina_garbanzo": {
+  "nombre": "Harina de garbanzo",
+  "unidad": "g",
+  "incluye": "harina.*garbanzo",
+  "excluye": "rebozador|mezcla|premezcla|falafel|snack"
+ },
+ "harina_arepas": {
+  "nombre": "Harina de maíz precocida para arepas",
+  "unidad": "g",
+  "incluye": "\\barepas?\\b|harina p\\.?a\\.?n\\b|harina (de )?maiz (blanco |blanca |amarill\\w )?precocid|maiz (blanco )?precocid|harina.*precocida.*maiz",
+  "excluye": "polenta|listas?|congelad|rellen",
+  "dificil": true
+ },
+ "maiz_blanco": {
+  "nombre": "Maíz blanco partido",
+  "unidad": "g",
+  "incluye": "\\bmaiz (blanco|pisado|partido)\\b|mazamorra",
+  "excluye": "harina|nachos|tortilla|lata|precocid|pochoclo|pisingallo|snack|tostad|arepa|taco"
+ },
+ "porotos_alubia": {
+  "nombre": "Porotos alubia o pallares",
+  "unidad": "g",
+  "incluye": "porotos? .*(alubia|pallar)|^porotos? (alubia|pallar)|\\balubias?\\b",
+  "excluye": "lata|conserva|remojad|al natural|negro|pasta|\\brem\\b|\\blat\\b|vida"
+ },
+ "porotos_negros": {
+  "nombre": "Porotos negros",
+  "unidad": "g",
+  "incluye": "porotos? .*negros?|frijol(es)? negros?",
+  "excluye": "soja|hamburg|snack|remojad|\\brem\\b|\\blata?\\b|conserva|refrit|sin sal|inalpa|refried|frit|medallon|ortega|costena"
+ },
+ "lentejas": {
+  "nombre": "Lentejas",
+  "unidad": "g",
+  "incluye": "^(legumbres? )?lentejas?\\b|lentejon",
+  "excluye": "guiso|sopa|hamburg|snack|fideo|medallon|harina|pasta|listo|remojad|\\brem\\b|\\blata?\\b|conserva|choc|confit"
+ },
+ "arroz": {
+  "nombre": "Arroz",
+  "unidad": "g",
+  "incluye": "^arroz\\b",
+  "excluye": "leche|galletit|harina|tostad|sopa|primavera|risotto|sabor|saboriz|listo|alfajor|snack|vinagre|integral|yamani|fideo|bebida|queso|pollo|azafran|valencian|oblea|inflad"
+ },
+ "pan_rallado": {
+  "nombre": "Pan rallado o panko",
+  "unidad": "g",
+  "incluye": "pan rallado|\\bpanko\\b|^rebozador",
+  "excluye": "garbanzo|sin tacc|arroz|avena"
+ },
+ "fecula": {
+  "nombre": "Fécula de maíz",
+  "unidad": "g",
+  "incluye": "fecula de maiz|almidon de maiz|^maizena",
+  "excluye": "mandioca|papa|postre"
+ },
+ "levadura": {
+  "nombre": "Levadura",
+  "unidad": "g",
+  "incluye": "\\blevadura\\b",
+  "excluye": "cerveza|copos|escamas|nutricional|suplement|comprimid|harina|pizza"
+ },
+ "tapas_empanada": {
+  "nombre": "Tapas de empanada",
+  "unidad": "un",
+  "incluye": "tapas?.*empanad|empanad.*tapas?|discos?.*empanad",
+  "excluye": "copetin|molde|congelada rellena"
+ },
+ "tomate_triturado": {
+  "nombre": "Tomate triturado o puré",
+  "unidad": "g",
+  "incluye": "(tomate|pure de tomate).*(tritur|pure|cubet|perita|pelad|passata|entero)|pure de tomate|^passata",
+  "excluye": "extracto|ketchup|seco|pizza|x kg|fresco|atun|sardina|fideo"
+ },
+ "huevo": {
+  "nombre": "Huevos",
+  "unidad": "un",
+  "incluye": "^huevos?\\b",
+  "excluye": "pascua|choc|codorniz|kinder|fideo|polvo|molde|liquid|clara|sorpresa|juguete"
+ },
+ "muzzarella": {
+  "nombre": "Queso muzzarella",
+  "unidad": "g",
+  "incluye": "\\bmu[zs]z?ar+el+a\\b|\\bmozzarel+a\\b",
+  "excluye": "pizza|tapa|sorrent|raviol|milanes|rebozad|empanad|bast|medallon|vegan|vegetal|rellen|canelon|sabor|bocadit|almendra|castan"
+ },
+ "queso_rallado": {
+  "nombre": "Queso rallado",
+  "unidad": "g",
+  "incluye": "queso rallado|rallado.*(reggianito|sardo|parmes)|(reggianito|sardo|parmesano|reggian).*rallad",
+  "excluye": "sabor|vegetal|vegan|snack|alimento a base"
+ },
+ "leche": {
+  "nombre": "Leche",
+  "unidad": "ml",
+  "incluye": "^leche (entera|descremada|parcialmente|fluida|larga|uat|ultra|la |sachet|.*entera|.*descrem)",
+  "excluye": "polvo|choc|dulce|condens|infant|bebe|coco|almendra|soja|evapor|cultivad|saboriz|vainilla|bifid|nutrilon|crecer|corporal|limpieza|frutilla"
+ },
+ "manteca": {
+  "nombre": "Manteca",
+  "unidad": "g",
+  "incluye": "^manteca\\b",
+  "excluye": "cacao|mani|galletit|sabor|corporal|labial|karite|cerdo|almendra"
+ },
+ "aceitunas": {
+  "nombre": "Aceitunas",
+  "unidad": "g",
+  "incluye": "^aceitunas?\\b",
+  "excluye": "aceite|pate|pasta|rellena|pizza|sabor|snack|pan |queso|atun|empanad"
+ },
+ "azucar": {
+  "nombre": "Azúcar",
+  "unidad": "g",
+  "incluye": "^azucar\\b",
+  "excluye": "impalpable|mascab|sin azucar|edulcor|negra|light|stevia|vainill|sobrecit",
+  "basico": true
+ },
+ "miel": {
+  "nombre": "Miel",
+  "unidad": "g",
+  "incluye": "^miel\\b|miel (de abeja|pura|liquida)",
+  "excluye": "shampoo|mostaza|galletit|sabor|jengibre|cereal|jabon|caramelo|crema|cana|avena|mani|alfajor",
+  "basico": true
+ },
+ "mayonesa": {
+  "nombre": "Mayonesa",
+  "unidad": "g",
+  "incluye": "^mayonesa\\b",
+  "excluye": "vegan|sin huevo|ajo|palta|aceituna|veggie",
+  "basico": true
+ },
+ "ketchup": {
+  "nombre": "Ketchup",
+  "unidad": "g",
+  "incluye": "^(salsa )?ketchup\\b",
+  "excluye": "papas|sabor|snack|mayonesa|honey|nacho",
+  "basico": true
+ },
+ "salsa_inglesa": {
+  "nombre": "Salsa inglesa",
+  "unidad": "ml",
+  "incluye": "salsa inglesa|worcester|aderezo ingles",
+  "excluye": ""
+ },
+ "caldo": {
+  "nombre": "Caldo en cubos",
+  "unidad": "g",
+  "incluye": "^caldos?\\b",
+  "excluye": "liquid|sopa|gato|perro",
+  "basico": true,
+  "gramos_por_unidad": 9.5
+ },
+ "aceite": {
+  "nombre": "Aceite de girasol o mezcla",
+  "unidad": "ml",
+  "incluye": "^aceite.*(girasol|mezcla|maiz|vegetal)",
+  "excluye": "oliva|corporal|bebe|motor|rocio|aerosol|spray|atun|coco",
+  "basico": true
+ },
+ "soja": {
+  "nombre": "Salsa de soja",
+  "unidad": "ml",
+  "incluye": "salsa (de )?soja|^soja salsa|\\bshoyu\\b",
+  "excluye": "fideo|ramen|sabor|snack|mani"
+ },
+ "aceite_sesamo": {
+  "nombre": "Aceite de sésamo",
+  "unidad": "ml",
+  "incluye": "aceite.*sesamo",
+  "excluye": "girasol|mezcla|galletit|corporal",
+  "dificil": true
+ },
+ "gochujang": {
+  "nombre": "Gochujang (pasta de ají coreana)",
+  "unidad": "g",
+  "incluye": "go(chu|chi)[jy]ang|pasta.*(aji|chile).*corean",
+  "excluye": "ramen|fideo|noodle|sabor|snack",
+  "dificil": true
+ },
+ "kimchi": {
+  "nombre": "Kimchi",
+  "unidad": "g",
+  "incluye": "\\bkimchi\\b",
+  "excluye": "ramen|fideo|noodle|sabor|snack|sopa|base",
+  "dificil": true
+ },
+ "curry": {
+  "nombre": "Curry en polvo",
+  "unidad": "g",
+  "incluye": "\\bcurry\\b",
+  "excluye": "sabor|salsa|pollo|fideo|ramen|noodle|snack|arroz|sopa|mani|papas|leche|pasta de|medallon|crunch"
+ },
+ "oregano": {
+  "nombre": "Orégano",
+  "unidad": "g",
+  "incluye": "^oregano\\b",
+  "excluye": "aceite|pizza|galletit|snack",
+  "basico": true
+ },
+ "pimenton": {
+  "nombre": "Pimentón",
+  "unidad": "g",
+  "incluye": "^pimenton\\b",
+  "excluye": "",
+  "basico": true
+ },
+ "comino": {
+  "nombre": "Comino",
+  "unidad": "g",
+  "incluye": "^comino\\b",
+  "excluye": "galletit|queso",
+  "basico": true
+ },
+ "pimienta": {
+  "nombre": "Pimienta",
+  "unidad": "g",
+  "incluye": "^pimienta\\b",
+  "excluye": "molinillo vacio|galletit|queso|snack",
+  "basico": true
+ }
+}
