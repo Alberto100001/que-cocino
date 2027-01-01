@@ -9,4 +9,4 @@ Lo escribe el robot en cada corrida.
 
 **Días con datos frescos:** 0 (meta: 4 de 7). **Platos completos, día típico:** 0 (meta: 14 de 20).
 
-**Intentos de lectura:** 4. Con datos: 0. Sin respuesta del servidor: 4. Rechazados: 0. Otros problemas: 0.
+**Intentos de lectura:** 5. Con datos: 0. Sin respuesta del servidor: 5. Rechazados: 0. Otros problemas: 0.
